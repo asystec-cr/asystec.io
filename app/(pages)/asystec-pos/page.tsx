@@ -1,5 +1,7 @@
+import { productDemoHref } from '~/shared/marketing/demo-contact.mjs';
 import JsonLd from '~/components/seo/JsonLd';
 import PosImageCarousel from '~/components/widgets/PosImageCarousel';
+import PosOfflineDemo from '~/components/widgets/PosOfflineDemo';
 import { getPortfolioPage } from '~/shared/data/seo-landings.data';
 import { buildLandingSchemas, buildPageMetadata } from '~/utils/seo';
 
@@ -214,6 +216,8 @@ const Page = () => {
           </div>
         </div>
 
+        <PosOfflineDemo />
+
         <div className="mt-12 grid gap-6 lg:grid-cols-2">
           <article className="rounded-xl border border-gray-200 bg-white p-6 shadow-sm dark:border-slate-700 dark:bg-slate-800">
             <h2 className="text-2xl font-bold text-gray-900 dark:text-white">Funcionalidades destacadas</h2>
@@ -324,7 +328,7 @@ const Page = () => {
             <div>
               <h2 className="text-2xl font-bold">Contacto por WhatsApp</h2>
               <p className="mt-1 text-sm text-green-50">
-                Escribinos y coordinamos una demo personalizada para tu negocio.
+                Abrí el chat y envianos un mensaje para coordinar una demo personalizada para tu negocio.
               </p>
             </div>
             <a
@@ -358,7 +362,7 @@ const Page = () => {
                 Solicitar demo
               </a>
               <a
-                href="/contact"
+                href={productDemoHref('asystec-pos')}
                 data-analytics-event="cta_contact"
                 data-analytics-label="Asystec POS contacto"
                 data-analytics-location="product_final_cta"

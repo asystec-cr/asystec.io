@@ -2,12 +2,13 @@ import Link from 'next/link';
 
 import JsonLd from '~/components/seo/JsonLd';
 import Contact from '~/components/widgets/Contact';
+import DemoContactForm from '~/components/widgets/DemoContactForm';
 import { contactLeadContact } from '~/shared/data/pages/contact.data';
+import { demoWhatsAppHref, getDemoProduct } from '~/shared/marketing/demo-contact.mjs';
 import { getWebsiteLeadReference } from '~/shared/marketing/hardware-lead';
 import { absoluteUrl, buildPageMetadata } from '~/utils/seo';
 
 const pagePath = '/contact';
-const contactWhatsAppMessage = 'Hola Asystec, quiero coordinar una demo para mi negocio.';
 const contactDescription =
   'Contacta a Asystec en Costa Rica para una demo de Nexo con IA, POS, facturación, cobros o software a medida. Revisamos tu proceso y el alcance que necesitas.';
 
@@ -142,10 +143,12 @@ const schemas = [
 
 const ContactPageContent = ({
   whatsappUrl,
-  contact,
+  productKey,
+  leadReference,
 }: {
   whatsappUrl: string;
-  contact: typeof contactLeadContact;
+  productKey?: string;
+  leadReference?: string;
 }) => (
   <>
     <JsonLd data={schemas} />
@@ -184,11 +187,11 @@ const ContactPageContent = ({
               data-analytics-location="contact_hero"
               data-analytics-type="secondary"
             >
-              Escribir por WhatsApp
+              Continuar en WhatsApp
             </a>
           </div>
           <p className="mt-5 max-w-3xl text-sm leading-6 text-gray-600 dark:text-slate-400">
-            Para una migración, basta con describir el origen y el resultado esperado. No envíes contraseñas, llaves,
+            Se abre un mensaje preparado. Revisalo y envialo desde WhatsApp. Para una migración, basta con describir el origen y el resultado esperado. No envíes contraseñas, llaves,
             certificados ni datos sensibles por este formulario.
           </p>
         </div>
@@ -231,7 +234,9 @@ const ContactPageContent = ({
         </div>
       </section>
 
-      <Contact {...contact} />
+      <Contact {...contactLeadContact}>
+        <DemoContactForm key={productKey} productKey={productKey} leadReference={leadReference} />
+      </Contact>
 
       <section className="py-14 md:py-20" aria-labelledby="demo-checklist-title">
         <div className="mx-auto grid max-w-6xl gap-10 px-4 sm:px-6 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">
@@ -263,6 +268,23 @@ const ContactPageContent = ({
         </div>
       </section>
 
+      <section id="soporte" aria-labelledby="soporte-title" className="scroll-mt-32 py-10">
+        <div className="mx-auto max-w-4xl px-4 sm:px-6">
+          <h2 id="soporte-title" className="text-2xl font-bold">Soporte para clientes</h2>
+          <p className="mt-3 leading-7 text-gray-700 dark:text-slate-300">
+            Si ya usás Asystec, completá el mensaje con el producto y lo que pasó. Envialo desde WhatsApp y no compartás contraseñas.
+          </p>
+          <a
+            href={`https://wa.me/50689754741?text=${encodeURIComponent('Hola Asystec, necesito soporte. Producto: ')}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn mt-4"
+          >
+            Abrir WhatsApp para soporte
+          </a>
+        </div>
+      </section>
+
       <section className="border-y border-gray-200 bg-gray-50 py-14 dark:border-slate-800 dark:bg-slate-900 md:py-20">
         <div className="mx-auto max-w-4xl px-4 sm:px-6">
           <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Preguntas frecuentes antes de contactar</h2>
@@ -271,6 +293,11 @@ const ContactPageContent = ({
               <article key={faq.question} className="py-6 first:pt-0 last:pb-0">
                 <h3 className="text-xl font-bold">{faq.question}</h3>
                 <p className="mt-3 leading-7 text-gray-700 dark:text-slate-300">{faq.answer}</p>
+                {faq.question.startsWith('Dónde solicito soporte') && (
+                  <Link href="#soporte" className="mt-2 inline-block font-semibold text-blue-700 underline dark:text-blue-300">
+                    Ir a soporte para clientes
+                  </Link>
+                )}
               </article>
             ))}
           </div>
@@ -283,8 +310,8 @@ const ContactPageContent = ({
             <div className="max-w-3xl">
               <h2 className="text-3xl font-bold tracking-tight">¿Listo para revisar tu operación?</h2>
               <p className="mt-4 text-lg leading-8 text-blue-100">
-                Envía el contexto básico por WhatsApp o revisa primero el portafolio y las opiniones públicas de
-                clientes.
+                Revisá y enviá el mensaje desde WhatsApp, o explorá primero el portafolio y las opiniones públicas
+                de clientes.
               </p>
             </div>
             <div className="mt-7 flex flex-col gap-3 sm:flex-row lg:mt-0 lg:flex-col">
@@ -298,7 +325,7 @@ const ContactPageContent = ({
                 data-analytics-location="contact_final"
                 data-analytics-type="primary"
               >
-                Coordinar por WhatsApp
+                Continuar en WhatsApp
               </a>
               <Link className="text-center font-semibold text-blue-100 hover:text-white hover:underline" href="/casos">
                 Ver casos y portafolio
@@ -311,17 +338,19 @@ const ContactPageContent = ({
   </>
 );
 
-const Page = ({ searchParams }: { searchParams: { ref?: string | string[] } }) => {
+const Page = ({ searchParams }: { searchParams: { ref?: string | string[]; producto?: string | string[] } }) => {
   const leadReference = getWebsiteLeadReference(searchParams.ref);
-  const messagePrefix = [contactWhatsAppMessage, leadReference].filter(Boolean).join('\n');
-  const whatsappUrl = `https://wa.me/50689754741?text=${encodeURIComponent(messagePrefix)}`;
-  const form = contactLeadContact.form;
-  const contact =
-    form?.submitAction?.type === 'whatsapp' && leadReference
-      ? { ...contactLeadContact, form: { ...form, submitAction: { ...form.submitAction, messagePrefix } } }
-      : contactLeadContact;
+  const productKey = typeof searchParams.producto === 'string' && getDemoProduct(searchParams.producto)
+    ? searchParams.producto
+    : undefined;
 
-  return <ContactPageContent contact={contact} whatsappUrl={whatsappUrl} />;
+  return (
+    <ContactPageContent
+      productKey={productKey}
+      leadReference={leadReference}
+      whatsappUrl={demoWhatsAppHref(productKey, leadReference)}
+    />
+  );
 };
 
 export default Page;
