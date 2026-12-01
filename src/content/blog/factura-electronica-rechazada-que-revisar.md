@@ -16,7 +16,7 @@ Separá tres archivos o pantallas: el comprobante emitido, la respuesta del vali
 
 | Lo que encontrás | Qué revisar primero |
 | --- | --- |
-| No hay respuesta del validador | Verificá de nuevo el estado del mismo documento. No emitas otro solo para averiguar qué pasó con el primero. |
+| No hay respuesta del validador | Verificá el estado del mismo comprobante. Si usás Tico Factura, su guía indica que permite volver a enviar ese mismo documento al validador cuando está sin respuesta. Eso no equivale a emitir uno nuevo. |
 | La respuesta indica rechazo | Leé el motivo completo y ubicá el dato señalado en el comprobante original. Confirmá con tu equipo el flujo de corrección aplicable antes de emitir otro documento. |
 | Figura aceptada, pero el cliente reporta un error | Separá la objeción del cliente del estado fiscal. Compartí el caso con quien revise el ajuste, sin etiquetarlo como rechazo de Hacienda. |
 
@@ -30,4 +30,4 @@ Anotá para cada una la clave, el estado y la próxima acción. El resultado cor
 
 Anotá la empresa emisora, fecha y hora, estado exacto y texto del motivo si está disponible. Compartí la clave o consecutivo solo por el canal autorizado de tu equipo. Si adjuntás una captura, ocultá los datos que no hagan falta y no incluyás contraseñas, PIN ni llaves criptográficas.
 
-Si operás con varios emisores, revisá también [cómo probar el flujo con dos empresas](/blog/facturacion-electronica-varias-empresas). En una [demo de Factura Pro](/contact#coordinar-demo) pedí que te muestren dónde encontrar el estado y la respuesta de un comprobante de prueba. Conocé más sobre [Factura Pro](/facturacionapp).
+Si operás con varios emisores, revisá también [cómo probar el flujo con dos empresas](/blog/facturacion-electronica-varias-empresas). En una [demo de Factura Pro](/contact?producto=factura-pro#coordinar-demo) pedí que te muestren dónde encontrar el estado y la respuesta de un comprobante de prueba. Conocé más sobre [Factura Pro](/facturacionapp).
