@@ -23,4 +23,4 @@ Imaginá que llevás dos empresas ficticias. Ambas ofrecen el mismo servicio por
 
 Por cada empresa anotá quién prepara, quién puede revisar, cómo se identifica el emisor antes de confirmar y dónde se consulta un comprobante ya procesado. Si algún paso quedó sin demostrar, dejalo como pendiente de validar, aunque el proveedor diga que ya se puede agregar la empresa.
 
-Para explorar el flujo de comprobantes y reportes, conocé [Factura Pro](/facturacionapp). Si tu equipo trabaja con más de un emisor, [coordiná una demo](/contact) y compartí cuántas empresas necesitan atender y qué debe hacer cada persona. Alcanzan ejemplos ficticios.
+Para explorar el flujo de comprobantes y reportes, conocé [Factura Pro](/facturacionapp). Si tu equipo trabaja con más de un emisor, [coordiná una demo](/contact?producto=factura-pro#coordinar-demo) y compartí cuántas empresas necesitan atender y qué debe hacer cada persona. Alcanzan ejemplos ficticios.
