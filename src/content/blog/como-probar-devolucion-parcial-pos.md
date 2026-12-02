@@ -33,4 +33,4 @@ Si el sistema no distingue esos casos, pedí que te muestren cuál es el control
 
 Para comparar los movimientos de un turno, usá la [guía para cuadrar efectivo, tarjeta y SINPE](/blog/como-cuadrar-caja-minisuper). Si lo que querés comprobar es qué unidades pueden volver a venderse, revisá también los [controles de inventario para tiendas](/soluciones/inventario).
 
-Si querés evaluar el flujo con tu comercio, [coordiná una demo](/contact) y contanos en qué turno se suelen atender las devoluciones y qué hacen con los artículos que no se pueden revender. No hace falta compartir facturas ni datos de clientes.
+Si querés evaluar el flujo con tu comercio, [coordiná una demo](/contact?producto=asystec-pos#coordinar-demo) y contanos en qué turno se suelen atender las devoluciones y qué hacen con los artículos que no se pueden revender. No hace falta compartir facturas ni datos de clientes.
