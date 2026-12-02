@@ -92,7 +92,7 @@ export const aperturaLocalGuidePage: LandingPageData = {
       items: [
         'Hacé una lista corta: terminal o computadora, impresora si necesitás un comprobante impreso y, solo si tu operación lo pide, gaveta o lector. Confirmá modelos y conexiones antes de comprar.',
         'Prepará una muestra de tu catálogo o menú: un producto frecuente, uno con una variación y un precio que el cajero deba distinguir sin ayuda.',
-        'Probá con datos ficticios una venta y un cierre: desde buscar el producto y cobrar hasta revisar qué queda registrado por medio de pago. Si atendés mesas, probá también el recorrido del pedido al cobro.',
+        'Ensayá la primera venta con datos ficticios: cargá 5 unidades de un producto, abrí la caja con ₡10.000 y vendé 1 unidad por ₡2.000 en efectivo. Sin retiros ni otros movimientos, deberían quedar 4 unidades y ₡12.000 en caja. Compará el conteo con el cierre. Si atendés mesas, probá también el recorrido del pedido al cobro.',
         'Pedí que la propuesta separe equipo, instalación, capacitación y soporte. Definí quién prepara cada cosa y cómo vas a atender si falla un dispositivo el primer día.',
       ],
     },
