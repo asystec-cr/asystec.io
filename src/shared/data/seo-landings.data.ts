@@ -3337,6 +3337,7 @@ export const guidePages: LandingPageData[] = [
         body: 'La salida a producción necesita una hora límite para dejar de actualizar el sistema anterior, cargar los datos finales y comenzar a registrar movimientos en el nuevo. El acceso anterior debe conservarse como respaldo hasta confirmar que la operación y los totales acordados son consistentes.',
         items: [
           'Definir responsables, horario de corte y movimientos pendientes',
+          'Si hay traslados en camino, sepáralos del inventario disponible. Ejemplo de prueba: al corte hay 14 unidades en la sucursal A, 8 en B y 6 que ya salieron de A pero aún no llegaron a B. Verifica que B muestre 8 antes de recibirlas y 14 después de registrar la recepción una sola vez; A debe quedar en 14. Acuerda dónde registrar los traslados pendientes si el nuevo POS no permite importarlos.',
           'Respaldar archivos y dejar evidencia de los totales de referencia',
           'Capacitar a caja y administración con escenarios cotidianos',
           'Acordar soporte inicial y qué hacer si una validación falla',
