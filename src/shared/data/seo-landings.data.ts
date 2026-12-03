@@ -3754,7 +3754,7 @@ export const guidePages: LandingPageData[] = [
       },
       {
         title: '4. Separa las pruebas de unidad, caja y metro',
-        body: 'Si compras por caja y vendes por unidad, pide que te muestren una recepción realista y el saldo en la unidad de venta. Si vendes por metro, prueba una venta fraccionaria y revisa el redondeo. Si tienes bodegas o sucursales, comprueba existencias por ubicación. No des estos flujos por incluidos sin verlos en el plan y configuración que vas a usar.',
+        body: 'Si comprás por caja y vendés por unidad, probá con dos cajas ficticias de 12 tornillos. A ₡6.000 por caja antes de impuestos, registrarías 24 unidades a ₡500 cada una. Vendé 3 en la demo y comprobá que queden 21 en esa ubicación. Preguntá si la conversión se hace automáticamente o si hay que ingresar cantidad y costo por unidad. Si vendés por metro, probá aparte un corte de 2,75 m y revisá la cantidad cobrada, el redondeo y el saldo restante. Confirmá ambos flujos en el plan y la configuración que vas a usar.',
       },
     ],
     decisionTable: {
