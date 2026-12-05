@@ -1,6 +1,8 @@
+import { productDemoHref } from '../../marketing/demo-contact.mjs';
+
 import type { LandingPageData } from '../seo-landings.data';
 
-const contactCta = { label: 'Coordinar demo', href: '/contact' };
+const contactCta = { label: 'Coordinar demo', href: productDemoHref('asystec-pos') };
 const whatsappCta = {
   label: 'Consultar por WhatsApp',
   href: 'https://wa.me/50689754741?text=Hola%20Asystec%2C%20quiero%20evaluar%20un%20sistema%20para%20controlar%20la%20caja%20de%20mi%20negocio.',
