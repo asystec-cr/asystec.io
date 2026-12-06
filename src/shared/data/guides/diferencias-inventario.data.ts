@@ -67,6 +67,16 @@ export const inventoryDifferencesGuidePage: LandingPageData = {
       ],
     },
     {
+      title: 'Ejemplo: contar inventario sin cerrar la tienda',
+      body: 'Si la tienda sigue abierta, compará el inventario físico y el saldo del sistema a la misma hora. Contá un solo producto y una ubicación a la vez, y anotá las ventas y entradas de ese producto que ocurran mientras contás.',
+      items: [
+        'A las 10:00, el sistema muestra 32 unidades de un producto en la tienda. Antes de cerrar el conteo se venden 5 y se reciben 4 en esa misma ubicación.',
+        'A las 10:15, la cantidad esperada es 31 (32 − 5 + 4). Si el conteo físico, actualizado a esa hora, da 30, revisá una diferencia de 1 unidad, no de 2.',
+        'Si el sistema ya muestra 31 a las 10:15, no vuelvas a restar las ventas ni a sumar la recepción. Si falta registrar un movimiento, verificalo antes de autorizar un ajuste.',
+        'En la demo, pedí probar la venta y la recepción con un producto ficticio. Confirmá si podés identificar hora, ubicación y responsable sin afectar la caja real.',
+      ],
+    },
+    {
       title: '3. Reconstruye los movimientos del periodo',
       body: 'Compara el historial de entradas y salidas desde el ultimo conteo confiable. La pregunta no es solo cuanto falta o sobra, sino que operacion debio cambiar la existencia y si quedo registrada con producto, cantidad, ubicacion y usuario correctos.',
       items: [
