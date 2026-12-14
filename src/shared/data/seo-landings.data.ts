@@ -559,7 +559,7 @@ export const portfolioPages: LandingPageData[] = [
     answer:
       'Cobros Pro es el software web de Asystec para administrar clientes, créditos, pagos, saldos, estados de cuenta y reportes de cobranza. Ayuda a que ventas, cobros y administración consulten la misma cartera sin depender de hojas o controles separados.',
     intro:
-      'La demo parte de ejemplos reales de cartera para revisar como se registran creditos y pagos, que debe mostrar cada estado de cuenta y cuales reportes necesita el equipo antes de confirmar el alcance.',
+      'En la primera demo usamos ejemplos ficticios de tu flujo de cobro. Revisamos abonos, saldos y estados de cuenta sin que tengás que compartir facturas ni comprobantes reales.',
     primaryCta: contactCta,
     secondaryCta: {
       label: 'Continuar en WhatsApp',
@@ -621,7 +621,7 @@ export const portfolioPages: LandingPageData[] = [
       },
       {
         title: 'Valida el alcance antes de implementar',
-        body: 'La demo debe usar ejemplos reales para separar lo que ya cubre Cobros Pro de cualquier configuracion, integracion o desarrollo adicional que necesite la operacion.',
+        body: 'Con casos ficticios que representen tu operación, confirmamos qué cubre Cobros Pro y qué requeriría configuración, integración o desarrollo adicional.',
         items: [
           'Cantidad de clientes, creditos y usuarios',
           'Reglas de pagos parciales y ajustes',
@@ -681,7 +681,7 @@ export const portfolioPages: LandingPageData[] = [
       {
         question: 'Cobros Pro genera estados de cuenta?',
         answer:
-          'Los estados de cuenta forman parte del alcance publicado. Conviene llevar un ejemplo a la demo para validar periodos, movimientos, datos del cliente y formato necesario.',
+          'Los estados de cuenta forman parte del alcance publicado. Llevá un ejemplo ficticio a la demo para revisar períodos, movimientos, campos y formato, sin exponer datos de clientes.',
       },
       {
         question: 'Cobros Pro envia recordatorios por WhatsApp o correo?',
