@@ -1677,7 +1677,7 @@ export const solutionPages: LandingPageData[] = [
       },
       {
         title: 'Como preparar una demo de cuentas por cobrar',
-        body: 'Una demo util debe revisar ejemplos reales de clientes, saldos y pagos. Asi se define si conviene Cobros Pro, una integracion o una plataforma a medida para el proceso de cobranza.',
+        body: 'Para la demo, prepará tres facturas ficticias: una por vencer, una vencida sin abonos y una vencida con un pago parcial. Compará cuánto queda pendiente y cuánto está vencido. No hace falta compartir nombres, cédulas ni comprobantes reales.',
         items: [
           'Cantidad de clientes con credito o saldos activos',
           'Formas de pago y reglas de abonos parciales',
