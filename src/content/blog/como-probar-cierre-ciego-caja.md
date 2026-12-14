@@ -8,14 +8,14 @@ En un **cierre ciego**, quien cuenta los billetes y monedas registra lo que enco
 
 ## Hacé dos cierres de prueba
 
-Usá una caja y dos usuarios de demo, sin dinero, pagos ni comprobantes reales. En dos turnos separados, simulá un fondo de ₡20.000, cobros en efectivo de ₡12.500 y un retiro de ₡5.000. Para ambos turnos, el efectivo esperado es **₡27.500**. Guardá esa cifra en la hoja del supervisor, no en la del cajero.
+Usá una caja y dos usuarios de demo, sin dinero, pagos ni comprobantes reales. Simulá dos turnos separados en la misma caja, con fondo de ₡20.000 en cada uno. En el primero, registrá cobros en efectivo de ₡12.500 y un retiro de ₡5.000. En el segundo, registrá ₡10.000 en efectivo y un retiro de ₡4.000. Guardá los montos esperados en la hoja del supervisor, no en la del cajero.
 
-| Turno de prueba | Conteo que registra el cajero | Resultado esperado para supervisión |
-| --- | ---: | --- |
-| Conteo completo | ₡27.500 | Sin diferencia |
-| Conteo con faltante | ₡27.000 | Faltante de ₡500 |
+| Turno de prueba | Efectivo esperado | Conteo del cajero | Diferencia |
+| --- | ---: | ---: | ---: |
+| 1 · Conteo completo | ₡27.500 | ₡27.500 | ₡0 |
+| 2 · Conteo con faltante | ₡26.000 | ₡25.500 | Faltante de ₡500 |
 
-En el segundo turno, que el supervisor pida un recuento sin decirle al cajero el monto esperado. Si la cuenta vuelve a dar ₡27.000, la diferencia sigue siendo ₡500. Revisá fondo, retiro y cobros de ese turno antes de registrar una justificación. No hagás un ajuste ficticio para que el reporte cuadre.
+En el segundo turno, que el supervisor pida un recuento sin decirle al cajero el monto esperado. Si la cuenta vuelve a dar ₡25.500, la diferencia sigue siendo ₡500. Si el reporte muestra un faltante de ₡2.000, revisá si comparaste el conteo con los ₡27.500 del turno anterior. Verificá caja, turno, fondo, retiro y cobros antes de registrar una justificación. No hagás un ajuste ficticio para que el reporte cuadre.
 
 ## Qué comprobar con cada perfil
 
