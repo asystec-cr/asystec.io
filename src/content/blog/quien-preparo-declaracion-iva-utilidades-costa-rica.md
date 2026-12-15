@@ -4,11 +4,11 @@ description: "Conocé cuándo Hacienda pregunta quién preparó la declaración,
 publishDate: "2026-12-06"
 ---
 
-Si tu contadora prepara la declaración de IVA y vos la presentás en TRIBU-CR, el nuevo apartado de Hacienda pregunta por ella. Preparar, revisar y presentar la declaración son tareas distintas.
+Si tu contadora prepara la declaración de IVA y vos la presentás en TRIBU-CR, los datos que pide Hacienda para identificar a quien la preparó dependen del período declarado. Preparar, revisar y presentar la declaración son tareas distintas.
 
 ## ¿Qué cambió y cuándo?
 
-Hacienda incorporó una pregunta para identificar si un profesional en ciencias contables o económicas preparó la declaración. Para Utilidades, el cambio empieza con el período fiscal 2026. Para el IVA mensual regular, la primera declaración indicada por Hacienda es la de enero de 2027. No confundás el período que estás declarando con el día en que ingresás al portal.
+Hacienda incorporó una pregunta para identificar si un profesional en ciencias contables o económicas preparó la declaración. Para Utilidades, el cambio empieza con el período fiscal 2026. Para el IVA mensual regular, la primera declaración indicada por Hacienda es la de enero de 2027. No confundás el período que estás declarando con el día en que ingresás al portal. Por ejemplo, el IVA de diciembre de 2026 no queda incluido en el cambio solo porque lo presentés en enero de 2027.
 
 ## ¿A quién se identifica?
 
