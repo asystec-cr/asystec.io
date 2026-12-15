@@ -23,6 +23,8 @@ Si aplicás los ₡50.000 a la primera, el saldo total sigue dando ₡150.000, p
 3. **Separá ingreso de aplicación.** Conservá el vínculo entre la transferencia y los dos abonos. Verificá que la suma aplicada sea ₡50.000, y que los saldos queden en ₡80.000 y ₡70.000.
 4. **No adivinés el reparto.** Si no hay instrucción o regla acordada para distribuirlo, marcá el movimiento como pendiente de aclaración en tu control interno antes de alterar saldos. No enviés un recordatorio con un monto sin verificar.
 
+**Si sobra una parte del depósito:** imaginá que entraron ₡55.000, pero el cliente solo indicó cómo aplicar ₡50.000. El movimiento bancario sigue siendo uno por ₡55.000. Si el reparto de ₡50.000 está confirmado, los saldos de las facturas siguen en ₡80.000 y ₡70.000; los otros ₡5.000 quedan pendientes de aplicar según la instrucción del cliente y el procedimiento de tu negocio. No creés otro ingreso ni elijás una tercera factura sin confirmación.
+
 Una vez confirmado el reparto, comprobá qué queda vencido o por vencer en el [reporte de antigüedad](/guias/reporte-antiguedad-cuentas-por-cobrar). El depósito no cambia por sí solo las fechas de vencimiento originales.
 
 ## Probalo en una demo
