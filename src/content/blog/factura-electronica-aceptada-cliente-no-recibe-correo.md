@@ -20,6 +20,8 @@ Buscá el comprobante por su clave y confirmá el emisor, el receptor y el estad
 
 Una vez confirmado el destinatario, entregá el XML original, la respuesta de Hacienda y el PDF mediante el canal acordado. La [guía de emisión de Tico Factura](https://www.hacienda.go.cr/docs/GuiaEmisiondecomprobanteselectronicos.pdf#page=18) muestra esos tres archivos como adjuntos separados. Antes de compartirlos, verificá que corresponden al mismo comprobante y que el destinatario está autorizado para recibirlos.
 
+Si descargaste varios comprobantes juntos, no confiés solo en el nombre de los archivos. Compará la clave del XML de la factura con la del XML de respuesta. Abrí el PDF y cotejá el emisor, el receptor y el consecutivo con la factura que encontraste. Si un adjunto no coincide, descargalo de nuevo desde el comprobante original antes de reenviar.
+
 **Ejemplo ficticio:** emitiste una factura por ₡24.000. Hacienda la aceptó, pero el correo rebotó. Confirmás el buzón, reenviás los archivos de la misma clave y pedís que verifiquen que pueden abrirlos. La venta sigue siendo una sola por ₡24.000. Si lo que estaba mal era el monto o el receptor en el comprobante, separá esa corrección del problema de correo.
 
 ## Probalo antes de elegir un sistema
