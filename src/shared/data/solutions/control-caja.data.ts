@@ -166,6 +166,7 @@ export const controlCajaSolutionPage: LandingPageData = {
     { label: 'Sistema POS para comercios', href: '/soluciones/pos' },
     { label: 'Reportes para pymes', href: '/soluciones/reportes' },
     { label: 'Inventario', href: '/soluciones/inventario' },
+    { label: 'Cómo probar una devolución parcial en el POS', href: '/blog/como-probar-devolucion-parcial-pos' },
     { label: 'Software multi-sucursal', href: '/soluciones/multi-sucursal' },
     { label: 'Cómo elegir un sistema POS', href: '/guias/como-elegir-sistema-pos' },
     { label: 'Cuánto cuesta un POS', href: '/guias/cuanto-cuesta-un-pos-costa-rica' },
