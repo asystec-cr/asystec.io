@@ -17,6 +17,8 @@ Usá una caja y dos usuarios de demo, sin dinero, pagos ni comprobantes reales. 
 
 En el segundo turno, que el supervisor pida un recuento sin decirle al cajero el monto esperado. Si la cuenta vuelve a dar ₡25.500, la diferencia sigue siendo ₡500. Si el reporte muestra un faltante de ₡2.000, revisá si comparaste el conteo con los ₡27.500 del turno anterior. Verificá caja, turno, fondo, retiro y cobros antes de registrar una justificación. No hagás un ajuste ficticio para que el reporte cuadre.
 
+Si la operación deja efectivo para el siguiente turno, separá ese fondo del retiro de cierre. En el segundo ejemplo, si dejás ₡20.000 y retirás ₡5.500 de lo contado, ambos montos suman los ₡25.500 físicos. El faltante sigue siendo ₡500: cambiar cuánto queda en la gaveta no lo corrige. Al iniciar el siguiente turno, verificá que no se sumen dos veces esos ₡20.000.
+
 ## Qué comprobar con cada perfil
 
 - **Cajero:** ¿puede registrar el monto contado sin ver el esperado antes de entregarlo? Revisá también si un reporte o vista previa de impresión se lo muestra durante el conteo.
