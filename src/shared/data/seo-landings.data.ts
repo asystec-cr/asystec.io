@@ -1,5 +1,6 @@
 import { agingGuideLink, agingGuidePage } from './guides/antiguedad-cuentas-por-cobrar.data';
 import { leadDemoHref, websiteLeadMessage } from '../marketing/hardware-lead';
+import { productDemoHref } from '../marketing/demo-contact.mjs';
 import { restauranteProProductPage } from './products/restaurante-pro.data';
 
 export type FaqItem = {
@@ -1628,7 +1629,7 @@ export const solutionPages: LandingPageData[] = [
       'Una pyme en Costa Rica necesita controlar cuentas por cobrar cuando vende a credito, acepta pagos parciales o debe dar seguimiento a clientes con saldos pendientes. El objetivo es saber quien debe, cuanto debe, que se pago, que esta vencido y que accion comercial sigue.',
     intro:
       'Asystec ayuda a negocios que necesitan ordenar clientes, creditos, pagos, estados de cuenta y reportes de cobranza desde Cobros Pro, una integracion con POS/facturacion o una plataforma ajustada al flujo real.',
-    primaryCta: contactCta,
+    primaryCta: { ...contactCta, href: productDemoHref('cobros-pro') },
     secondaryCta: whatsappCta,
     highlights: [
       'Consultar quién debe, cuánto debe y qué movimientos tiene cada cuenta.',
@@ -1749,7 +1750,7 @@ export const solutionPages: LandingPageData[] = [
       { label: 'Distribuidores', href: '/industrias/distribuidores' },
       { label: 'Gimnasios y fitness', href: '/industrias/gimnasios' },
       { label: 'Plataformas a medida', href: '/plataformas' },
-      { label: 'Coordinar demo', href: '/contact' },
+      { label: 'Coordinar demo', href: productDemoHref('cobros-pro') },
     ],
   },
   {
