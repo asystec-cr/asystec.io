@@ -3618,6 +3618,7 @@ export const guidePages: LandingPageData[] = [
           'Venta y cobro con los medios usados por la tienda',
           'Factura electronica o comprobante desde el mismo flujo',
           'Cambio o devolucion con trazabilidad de inventario',
+          'Para probar un cambio sin diferencia de precio, vendé una camiseta negra talla S de ₡8.000 y cambiala en la demo por una negra talla M del mismo precio. Si la talla S vuelve apta para vender, esperá +1 en S y −1 en M respecto al momento anterior al cambio, sin cobrar otros ₡8.000. Si vuelve dañada, comprobá que no quede disponible para vender.',
           'Permisos de cajero, encargado y administracion',
         ],
       },
@@ -3639,6 +3640,15 @@ export const guidePages: LandingPageData[] = [
           'Productos con mayor o menor movimiento',
           'Resultados por tienda, caja, usuario o periodo',
           'Datos exportables para compras y administracion',
+        ],
+      },
+      {
+        title: 'Comprueba si detectas un faltante por talla y color',
+        body: 'En una tienda de prueba, registra dos camisetas negras talla S y una azul talla M del mismo modelo. Simula vender la única azul M. El total del modelo baja de 3 a 2, pero ya no queda ninguna azul M. Las dos negras S siguen disponibles.',
+        items: [
+          'Busca la camiseta azul M en caja y revisa si puedes distinguir que esa combinación está agotada.',
+          'Pide que te muestren si el reporte de reposición separa tallas y colores, en lugar de mostrar solo el total del modelo.',
+          'Si tienes varias tiendas, confirma si puedes distinguir las existencias de cada local.',
         ],
       },
     ],
