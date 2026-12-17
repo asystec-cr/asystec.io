@@ -10,6 +10,8 @@ El cliente dice que no le llegó la factura. Si ya verificaste que Hacienda acep
 
 Buscá el comprobante por su clave y confirmá el emisor, el receptor y el estado de Hacienda. Si tenés solo el PDF, buscá también el XML de respuesta antes de darlo por aceptado. Si la respuesta sigue pendiente, revisá el estado del documento original antes de intentar otra emisión.
 
+El **mensaje del receptor** (`MensajeReceptor`) puede referirse a la misma clave, pero no prueba que Hacienda aceptó la factura original. La [estructura oficial de comprobantes electrónicos](https://www.hacienda.go.cr/docs/ANEXOS_Y_ESTRUCTURAS_V4.4.pdf#page=61) distingue ambos mensajes. Para verificar la aceptación, buscá la respuesta de Hacienda que corresponde a la factura, no la confirmación del receptor.
+
 ## 2. Revisá qué pasó con el correo
 
 - **El envío está en proceso:** confirmá si el sistema todavía lo está preparando o tiene un intento pendiente. Evitá crear varios envíos mientras no conozcás ese estado.
