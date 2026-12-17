@@ -708,8 +708,8 @@ export const portfolioPages: LandingPageData[] = [
       { label: 'Casos y portafolio', href: '/casos' },
     ],
     finalCta: {
-      title: 'Prueba Cobros Pro con una muestra de tu cartera',
-      body: 'Revisemos clientes, creditos, pagos, saldos, estados de cuenta, usuarios y reportes para confirmar que cubre el producto y que requiere alcance adicional. Si continuás en WhatsApp, revisá y enviá el mensaje ahí.',
+      title: 'Probá Cobros Pro con un ejemplo ficticio',
+      body: 'Revisá con un ejemplo ficticio qué cubre Cobros Pro y qué requiere configuración o trabajo adicional. Si continuás en WhatsApp, revisá y enviá el mensaje ahí.',
       primary: contactCta,
       secondary: {
         label: 'Continuar en WhatsApp',
@@ -1633,7 +1633,7 @@ export const solutionPages: LandingPageData[] = [
     highlights: [
       'Consultar quién debe, cuánto debe y qué movimientos tiene cada cuenta.',
       'Conectar cobranza con clientes, pagos, saldos, reportes y gerencia.',
-      'Preparar una demo con cartera actual, reglas de pago y estados de cuenta.',
+      'Preparar una demo con saldos ficticios, reglas de pago y estados de cuenta.',
       'Comparar Cobros Pro con las necesidades de seguimiento de la cartera.',
     ],
     modules: [
