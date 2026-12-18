@@ -25,6 +25,10 @@ Si la operación deja efectivo para el siguiente turno, separá ese fondo del re
 - **Supervisor:** ¿puede distinguir esperado, contado y diferencia en la caja y el turno correctos? ¿Queda identificado quién registró el conteo y quién lo revisó?
 - **Recuento:** si el sistema permite corregir un conteo, preguntá si conserva el primero, la hora, el usuario y el motivo. Si se resuelve fuera del POS, definí dónde quedarán anotados esos datos y quién revisará la diferencia.
 
+## Si el POS muestra el monto esperado antes del conteo
+
+Podés separar los pasos manualmente: el cajero anota el efectivo contado, la caja, el turno y la hora antes de abrir el reporte. El supervisor compara ese registro con el esperado y, si pide un recuento, conserva los dos montos. En el ejemplo, anotá primero ₡25.500; solo después comparalo con los ₡26.000 del reporte. Esto ayuda a mantener un conteo independiente, pero no equivale a que el POS oculte el esperado por permisos.
+
 El cierre ciego comprueba cómo se recoge el conteo; no explica por sí solo por qué faltó plata. Para revisar tarjeta y SINPE sin mezclarlos con la gaveta, usá la [guía de cierre de caja de minisúper](/blog/como-cuadrar-caja-minisuper).
 
 Si manejás varias cajas o cambios de turno, revisá qué necesitás de un [sistema de control de caja](/soluciones/control-de-caja). [Coordiná una demo de Asystec POS](/contact?producto=asystec-pos#coordinar-demo) y pedí probar el conteo con los permisos de cajero y supervisor. Confirmá en la demo si tu configuración admite el cierre ciego y cómo registra los recuentos.
