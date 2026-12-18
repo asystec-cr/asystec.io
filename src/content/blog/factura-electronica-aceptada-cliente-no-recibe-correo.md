@@ -18,6 +18,8 @@ El **mensaje del receptor** (`MensajeReceptor`) puede referirse a la misma clave
 - **El correo rebotó:** confirmá la dirección exacta con tu contacto habitual. No inventés otra variante de la dirección.
 - **El sistema dice que lo envió:** compará el destino con el correo confirmado y pedile al cliente que revise correo no deseado o cuarentena. La etiqueta del sistema no prueba que esté en su bandeja.
 
+Si al cliente **sí le llegó el PDF pero no el XML**, no tratés el correo como perdido ni emitás otra factura. Confirmá cuál archivo falta o no se puede abrir. Si su empresa usa un buzón distinto para recibir XML, verificá que esté autorizado y acordá por cuál canal entregar el archivo faltante de la misma clave. Cambiar el destino del reenvío no cambia quién figura como receptor en la factura.
+
 ## 3. Entregá el mismo comprobante
 
 Una vez confirmado el destinatario, entregá el XML original, la respuesta de Hacienda y el PDF mediante el canal acordado. La [guía de emisión de Tico Factura](https://www.hacienda.go.cr/docs/GuiaEmisiondecomprobanteselectronicos.pdf#page=18) muestra esos tres archivos como adjuntos separados. Antes de compartirlos, verificá que corresponden al mismo comprobante y que el destinatario está autorizado para recibirlos.
