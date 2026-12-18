@@ -24,7 +24,7 @@ export const inventoryDifferencesGuidePage: LandingPageData = {
   primaryCta: contactCta,
   secondaryCta: whatsappCta,
   heroNote:
-    'El origen puede variar por producto, bodega, usuario y periodo. Una demo util debe partir de ejemplos reales y no de una lista generica de funciones.',
+    'El origen puede variar por producto, bodega, usuario y periodo. Para la demo, prepará un caso ficticio que reproduzca tu operación, sin compartir registros reales.',
   highlightsTitle: 'Senales de que el problema necesita una revision estructurada',
   highlights: [
     'El conteo fisico cambia cada vez que se repite o depende de archivos separados.',
@@ -149,12 +149,12 @@ export const inventoryDifferencesGuidePage: LandingPageData = {
     {
       question: 'Un POS puede ayudar a reducir diferencias de inventario?',
       answer:
-        'Puede ayudar si ventas, compras, devoluciones, traslados y ajustes actualizan existencias con usuarios e historial claros. La demo debe probar esos movimientos con productos reales y confirmar que reportes y permisos necesita el negocio.',
+        'Puede ayudar si ventas, compras, devoluciones, traslados y ajustes actualizan existencias con usuarios e historial claros. Probá esos movimientos con productos ficticios y confirmá qué reportes y permisos necesita el negocio.',
     },
     {
       question: 'Que informacion conviene llevar a una demo de inventario?',
       answer:
-        'Lleva una muestra de productos, codigos, unidades, existencias actuales, ubicaciones, ejemplos de diferencias, archivos usados y los movimientos que hoy son dificiles de rastrear. Eso permite evaluar el flujo sin prometer una importacion o configuracion antes de revisar los datos.',
+        'Prepará un producto ficticio, dos ubicaciones y uno o dos movimientos difíciles de rastrear. Podés reproducir el formato de tus archivos con datos inventados, sin enviar reportes de existencias ni datos de clientes o proveedores.',
     },
   ],
   relatedTitle: 'Recursos para ordenar el control de inventario',
@@ -170,8 +170,8 @@ export const inventoryDifferencesGuidePage: LandingPageData = {
     { label: 'Coordinar demo', href: '/contact' },
   ],
   finalCta: {
-    title: 'Lleva una diferencia real de inventario a la demo',
-    body: 'Asystec puede revisar productos, ubicaciones, movimientos, usuarios y reportes para demostrar como quedaria el control de inventario en el flujo real de tu negocio.',
+    title: 'Probá una diferencia de inventario con datos ficticios',
+    body: 'Usá un producto de ejemplo y simulá un conteo con una venta entre el inicio y el cierre. Revisá en la demo si el historial permite explicar la diferencia sin cambiar existencias reales.',
     primary: contactCta,
     secondary: whatsappCta,
   },
