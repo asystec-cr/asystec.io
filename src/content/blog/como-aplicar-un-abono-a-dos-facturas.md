@@ -25,7 +25,7 @@ Si aplicás los ₡50.000 a la primera, el saldo total sigue dando ₡150.000, p
 
 **Si sobra una parte del depósito:** imaginá que entraron ₡55.000, pero el cliente solo indicó cómo aplicar ₡50.000. El movimiento bancario sigue siendo uno por ₡55.000. Si el reparto de ₡50.000 está confirmado, los saldos de las facturas siguen en ₡80.000 y ₡70.000; los otros ₡5.000 quedan pendientes de aplicar según la instrucción del cliente y el procedimiento de tu negocio. No creés otro ingreso ni elijás una tercera factura sin confirmación.
 
-**Al revisar el cierre, compará tres cifras por separado:** lo recibido (₡55.000), lo aplicado (₡50.000) y lo pendiente de aplicar (₡5.000). La suma de los saldos de las dos facturas sigue siendo ₡150.000. Si tu estado de cuenta distingue entre saldo por factura y saldo neto del cliente, revisá dónde aparece ese importe sin aplicar antes de cobrar o comunicar un total.
+**Al revisar el cierre, compará tres cifras por separado:** lo recibido (₡55.000), lo aplicado (₡50.000) y lo pendiente de aplicar (₡5.000). La suma de los saldos de las dos facturas sigue siendo ₡150.000. Si el estado de cuenta ya descuenta esos ₡5.000 como crédito a favor, el saldo neto del cliente sería ₡145.000, aunque las facturas todavía sumen ₡150.000. No vuelvas a restar los ₡5.000 del saldo neto. Si el reporte muestra solo las facturas, identificá los ₡5.000 por separado y confirmá cómo se aplicarán antes de comunicar el monto por cobrar.
 
 Una vez confirmado el reparto, comprobá qué queda vencido o por vencer en el [reporte de antigüedad](/guias/reporte-antiguedad-cuentas-por-cobrar). El depósito no cambia por sí solo las fechas de vencimiento originales.
 
