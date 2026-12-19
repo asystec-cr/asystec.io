@@ -17,14 +17,16 @@ Separá tres archivos o pantallas: el comprobante emitido, la respuesta del vali
 | Lo que encontrás | Qué revisar primero |
 | --- | --- |
 | No hay respuesta del validador | Verificá el estado del mismo comprobante. Si usás Tico Factura, su guía indica que permite volver a enviar ese mismo documento al validador cuando está sin respuesta. Eso no equivale a emitir uno nuevo. |
-| La respuesta indica rechazo | Leé el motivo completo y ubicá el dato señalado en el comprobante original. Confirmá con tu equipo el flujo de corrección aplicable antes de emitir otro documento. |
+| Hacienda rechazó el comprobante | Leé el motivo y corregí el dato señalado. El comprobante rechazado no tiene validez tributaria: el emisor debe emitir sin demora uno nuevo que haga referencia al rechazado. No emitás una nota de crédito para anular ese comprobante. |
 | Figura aceptada, pero el cliente reporta un error | Separá la objeción del cliente del estado fiscal. Compartí el caso con quien revise el ajuste, sin etiquetarlo como rechazo de Hacienda. |
+
+La regla para el rechazo de Hacienda está en el [artículo 19 del Reglamento de Comprobantes Electrónicos](https://www.hacienda.go.cr/docs/REGLAMENTO_DE_COMPROBANTES_ELECTRONICOS.pdf#page=23). No la apliqués a una factura aceptada solo porque el cliente objetó un dato.
 
 ## 3. Probá con dos ventas iguales
 
 Imaginá dos ventas de ₡12.500 emitidas el mismo día. En la primera, el validador rechazó el comprobante e indicó un desacuerdo en la identificación del receptor. En la segunda todavía no hay respuesta. Agregá al ejercicio una tercera venta que figura aceptada pero cuyo cliente cuestiona la cantidad.
 
-Anotá para cada una la clave, el estado y la próxima acción. El resultado correcto no son tres reenvíos: es un caso para verificar datos, otro para consultar el estado y otro para revisar la objeción por separado. Usá comprobantes ficticios o capturas de demo, sin hacer envíos reales a Hacienda.
+Anotá para cada una la clave, el estado y la próxima acción. El resultado correcto no son tres reenvíos: es un caso para corregir y sustituir el comprobante rechazado, otro para consultar el estado del pendiente y otro para revisar la objeción por separado. Usá comprobantes ficticios o capturas de demo, sin hacer envíos reales a Hacienda.
 
 ## Qué preparar para soporte
 
