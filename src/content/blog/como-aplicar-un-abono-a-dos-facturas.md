@@ -31,4 +31,6 @@ Una vez confirmado el reparto, comprobá qué queda vencido o por vencer en el [
 
 ## Probalo en una demo
 
-Si tu equipo cobra por transferencia, [coordiná una demo de Cobros Pro](/contact?producto=cobros-pro#coordinar-demo) y pedí probar estas dos facturas ficticias. Verificá qué registro conserva la referencia, cómo quedan identificadas las dos aplicaciones y cómo se refleja el saldo en el estado de cuenta. Consultá si el reparto se hace en un paso o requiere registros vinculados en tu configuración; no hace falta usar cuentas bancarias ni documentos de clientes reales. Más sobre [cómo ordenar las cuentas por cobrar](/soluciones/cuentas-por-cobrar).
+En Cobros Pro, **Pago agrupado** aplica el dinero a las facturas seleccionadas por orden de vencimiento: primero cubre la que vence antes y solo pasa a la siguiente si queda dinero. Con las dos facturas del ejemplo, la primera en ese orden absorbería los ₡50.000 completos. Si el cliente indicó ₡30.000 para una y ₡20.000 para la otra, no guardés un pago agrupado que no respete ese reparto.
+
+[Coordiná una demo de Cobros Pro](/contact?producto=cobros-pro#coordinar-demo) y pedí ver cómo registrar el reparto acordado sin duplicar el ingreso y cómo conciliar cualquier monto pendiente de aplicar. Usá facturas ficticias: no hace falta compartir documentos de clientes ni datos bancarios reales. Más sobre [cómo ordenar las cuentas por cobrar](/soluciones/cuentas-por-cobrar).
