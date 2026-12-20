@@ -28,6 +28,8 @@ Si descargaste varios comprobantes juntos, no confiés solo en el nombre de los 
 
 **Ejemplo ficticio:** emitiste una factura por ₡24.000. Hacienda la aceptó, pero el correo rebotó. Confirmás el buzón, reenviás los archivos de la misma clave y pedís que verifiquen que pueden abrirlos. La venta sigue siendo una sola por ₡24.000. Si lo que estaba mal era el monto o el receptor en el comprobante, separá esa corrección del problema de correo.
 
+¿Ya usás Factura Pro y todavía te falta un archivo? [Pedí soporte para clientes](/contact#soporte) e indicá qué falta: el XML original, la respuesta de Hacienda o el PDF. No compartás contraseñas, PIN ni llaves.
+
 ## Probalo antes de elegir un sistema
 
 En una [demo de Factura Pro](/contact?producto=factura-pro#coordinar-demo), usá una factura ficticia y preguntá dónde se comprueba la respuesta de Hacienda y dónde se revisa qué pasó con la entrega. Pedí ver cómo recuperar los tres archivos del mismo documento sin generar otra factura. Las opciones y permisos de reenvío se revisan en la demo. Conocé más sobre [Factura Pro](/facturacionapp).
