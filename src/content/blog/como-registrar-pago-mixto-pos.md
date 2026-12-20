@@ -23,7 +23,7 @@ Al confirmar, buscá **un solo número de venta** y revisá el detalle del pago.
 
 ## Si un cobro no se confirma, no cierres la venta como pagada
 
-Si el datáfono no confirma el cargo, revisá su estado antes de intentar cobrarlo de nuevo. Si el cliente elige completar el pago por SINPE Móvil, confirmá el ingreso en la cuenta receptora y registrá el medio que efectivamente se usó. Una captura no reemplaza la verificación del ingreso.
+Si ya recibiste ₡7.000 en efectivo y el datáfono no confirma el cargo de ₡5.000, no des la venta por pagada ni cobrés esos ₡5.000 por otro medio mientras el resultado siga sin aclararse. Consultá el estado de la transacción con el proveedor del datáfono. Si el cargo se aprobó, no lo repitás: son ₡7.000 en efectivo y ₡5.000 en tarjeta. Si confirmás que no hubo cargo y el cliente elige SINPE Móvil, cobrá solo los ₡5.000 restantes. Confirmá el ingreso en la cuenta receptora antes de registrar el pago como ₡7.000 en efectivo y ₡5.000 por SINPE. Una captura no sustituye esa verificación.
 
 Si la venta ya quedó cerrada con el reparto incorrecto, primero guardá el número de venta y las referencias necesarias para que la persona encargada revise el caso. En Asystec POS, el manual documenta [Mixto en el registro de la venta](https://asystec.gitbook.io/pos/guias-operativas/sales-and-cash), pero aclara que [Corregir pago](https://asystec.gitbook.io/pos/guias-operativas/cambiar-metodo-pago-factura) no sirve para ventas mixtas ni modifica un XML fiscal ya generado. Reclasificar un pago en caja tampoco cobra ni devuelve dinero por sí solo. No repitás el cobro solo para que el reporte cuadre.
 
