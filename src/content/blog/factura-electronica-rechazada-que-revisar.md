@@ -20,7 +20,7 @@ Separá tres archivos o pantallas: el comprobante emitido, la respuesta del vali
 | Hacienda rechazó el comprobante | Leé el motivo y corregí el dato señalado. El comprobante rechazado no tiene validez tributaria: el emisor debe emitir sin demora uno nuevo que haga referencia al rechazado. No emitás una nota de crédito para anular ese comprobante. |
 | Figura aceptada, pero el cliente reporta un error | Separá la objeción del cliente del estado fiscal. Compartí el caso con quien revise el ajuste, sin etiquetarlo como rechazo de Hacienda. |
 
-La regla para el rechazo de Hacienda está en el [artículo 19 del Reglamento de Comprobantes Electrónicos](https://www.hacienda.go.cr/docs/REGLAMENTO_DE_COMPROBANTES_ELECTRONICOS.pdf#page=23). No la apliqués a una factura aceptada solo porque el cliente objetó un dato.
+La regla para el rechazo de Hacienda está en el [artículo 19 del Reglamento de Comprobantes Electrónicos](https://www.hacienda.go.cr/docs/REGLAMENTO_DE_COMPROBANTES_ELECTRONICOS.pdf#page=23). No la apliqués a una factura aceptada solo porque el cliente objetó un dato. Si el receptor presentó un rechazo formal y Hacienda confirmó ese mensaje, es un caso distinto: el [artículo 20 del reglamento](https://www.hacienda.go.cr/docs/REGLAMENTO_DE_COMPROBANTES_ELECTRONICOS.pdf#page=24) prevé una nota de crédito para modificar o anular el efecto contable, total o parcialmente. Un correo del cliente no es esa confirmación.
 
 ## 3. Probá con dos ventas iguales
 
@@ -31,5 +31,7 @@ Anotá para cada una la clave, el estado y la próxima acción. El resultado cor
 ## Qué preparar para soporte
 
 Anotá la empresa emisora, fecha y hora, estado exacto y texto del motivo si está disponible. Compartí la clave o consecutivo solo por el canal autorizado de tu equipo. Si adjuntás una captura, ocultá los datos que no hagan falta y no incluyás contraseñas, PIN ni llaves criptográficas.
+
+Si ya usás Factura Pro y no encontrás la respuesta del validador, acudí a [soporte para clientes](/contact#soporte). Si estás evaluando el sistema, usá la demo con comprobantes de prueba, no con los documentos del incidente.
 
 Si operás con varios emisores, revisá también [cómo probar el flujo con dos empresas](/blog/facturacion-electronica-varias-empresas). En una [demo de Factura Pro](/contact?producto=factura-pro#coordinar-demo) pedí que te muestren dónde encontrar el estado y la respuesta de un comprobante de prueba. Conocé más sobre [Factura Pro](/facturacionapp).
