@@ -602,7 +602,7 @@ export const portfolioPages: LandingPageData[] = [
       },
       {
         title: 'Registra pagos y conserva el historial',
-        body: 'Un control de cobros necesita explicar que se pago y que sigue pendiente. Relacionar pagos y abonos con el cliente ayuda a mantener un saldo comprensible sin reconstruir movimientos manualmente.',
+        body: 'Probá con una factura ficticia de ₡48.000 y un abono de ₡18.000: el estado de cuenta debería mostrar el abono y dejar ₡30.000 pendientes. Compará ese saldo con el detalle de la factura. Si el abono ya aparece en el historial, no lo registrés otra vez para cuadrar el saldo.',
         items: [
           'Pagos y abonos asociados con el cliente',
           'Movimientos disponibles para revisar diferencias',
