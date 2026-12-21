@@ -65,6 +65,7 @@ export const facturaProProductPage: LandingPageData = {
         'Ejemplos ficticios de clientes, productos o servicios',
         'Forma actual de cotizar y registrar pagos',
         'Consultas y reportes necesarios para administrar',
+        'Probá un caso ficticio: dos servicios a ₡12.500 cada uno. Compará el subtotal de ₡25.000 entre la cotización y el comprobante de muestra; luego revisá cómo quedaría un pago simulado, sin emitir ni cobrar de verdad.',
       ],
     },
     {
@@ -133,7 +134,7 @@ export const facturaProProductPage: LandingPageData = {
     {
       question: 'Se pueden migrar clientes y productos desde otro sistema?',
       answer:
-        'La migracion no debe asumirse. Asystec necesita revisar una muestra, calidad de datos, campos disponibles, volumen y alcance historico antes de confirmar una importacion.',
+        'La migración no debe asumirse. Para la primera demo, recreá los campos de tu archivo con datos ficticios. Antes de confirmar una importación, hay que revisar el formato, la calidad de los datos, el volumen y el historial que querés trasladar.',
     },
     {
       question: 'Factura Pro incluye inventario, contabilidad o integraciones?',
