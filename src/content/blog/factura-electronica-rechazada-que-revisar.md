@@ -28,6 +28,12 @@ Imaginá dos ventas de ₡12.500 emitidas el mismo día. En la primera, el valid
 
 Anotá para cada una la clave, el estado y la próxima acción. El resultado correcto no son tres reenvíos: es un caso para corregir y sustituir el comprobante rechazado, otro para consultar el estado del pendiente y otro para revisar la objeción por separado. Usá comprobantes ficticios o capturas de demo, sin hacer envíos reales a Hacienda.
 
+## 4. Si Hacienda rechazó el mensaje del receptor, revisá cuál XML falló
+
+Ejemplo ficticio: Hacienda aceptó una factura de ₡18.000. El comprador envió una confirmación electrónica, pero Hacienda rechazó ese mensaje. En este caso, lo rechazado es el XML del receptor, no la factura del proveedor.
+
+El [artículo 10 de la resolución técnica de comprobantes electrónicos](https://www.hacienda.go.cr/docs/Resolucion_General_sobre_disposiciones_tecnicas_comprobantes_electronicos_para.pdf#page=8) indica que el receptor debe generar un nuevo mensaje si Hacienda rechaza su confirmación. Revisá el motivo en la respuesta de ese mensaje. Como emisor, no dupliqués la factura ni emitás una nota de crédito solo por ese rechazo. Si lo que Hacienda confirmó fue un rechazo formal del comprador sobre la factura, revisá el ajuste que corresponde según el artículo 20 del reglamento.
+
 ## Qué preparar para soporte
 
 Anotá la empresa emisora, fecha y hora, estado exacto y texto del motivo si está disponible. Compartí la clave o consecutivo solo por el canal autorizado de tu equipo. Si adjuntás una captura, ocultá los datos que no hagan falta y no incluyás contraseñas, PIN ni llaves criptográficas.
