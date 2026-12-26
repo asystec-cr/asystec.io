@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import ResourceHub from '~/components/widgets/ResourceHub';
 
 import { fetchPosts } from '~/utils/posts';
 
@@ -22,8 +23,11 @@ export default async function Blog() {
         <p className="mt-4 max-w-2xl text-lg">
           Ideas y ejemplos para resolver tareas de caja, inventario, facturación y cobros en comercios de Costa Rica.
         </p>
+        <Link href="#recursos" className="mt-5 inline-flex min-h-11 items-center rounded-md border border-gray-300 px-4 py-2 font-semibold hover:underline dark:border-slate-600" data-analytics-event="cta_navigation" data-analytics-label="Recursos y ayuda por producto" data-analytics-location="blog_header">
+          Recursos y ayuda por producto ↓
+        </Link>
       </header>
-      <ul className="grid grid-cols-1 gap-6 md:grid-cols-2">
+      <ul id="articulos" aria-label="Artículos del blog" className="scroll-mt-28 grid grid-cols-1 gap-6 md:grid-cols-2">
         {posts.map(({ slug, title, description, publishDate }) => (
           <li key={slug} className="rounded-xl border border-gray-200 p-6 dark:border-slate-700">
             {publishDate && (
@@ -40,6 +44,7 @@ export default async function Blog() {
           </li>
         ))}
       </ul>
+      <ResourceHub />
     </section>
   );
 }
