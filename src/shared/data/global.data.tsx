@@ -163,6 +163,7 @@ export const headerData: HeaderProps = {
       icon: IconChevronDown,
       links: [
         { label: 'Blog de Asystec', href: '/blog' },
+        { label: 'Recursos y ayuda por producto', href: '/blog#recursos' },
         {
           label: 'Elegir sistema POS',
           href: '/guias/como-elegir-sistema-pos',
@@ -228,6 +229,7 @@ export const headerData: HeaderProps = {
       label: 'Soporte',
       icon: IconChevronDown,
       links: [
+        { label: 'Recursos y ayuda por producto', href: '/blog#recursos' },
         { label: 'Pedir soporte por WhatsApp', href: '/contact#soporte' },
         {
           label: 'Asystec POS',
@@ -498,6 +500,7 @@ export const footerData2: FooterProps = {
       links: [
         { label: 'Sobre Asystec', href: '/about' },
         { label: 'Casos y portafolio', href: '/casos' },
+        { label: 'Recursos y ayuda', href: '/blog#recursos' },
         { label: 'Preguntas frecuentes', href: '/faqs' },
         { label: 'Contacto', href: '/contact' },
       ],
