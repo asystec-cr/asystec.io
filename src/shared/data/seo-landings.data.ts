@@ -2775,6 +2775,166 @@ const guide = (
 export const guidePages: LandingPageData[] = [
   agingGuidePage,
   {
+    "slug": "formatos-datos-migracion-software",
+    "path": "/guias/formatos-datos-migracion-software",
+    "kind": "guide",
+    "schemaType": "Article",
+    "title": "Qué datos preparar para migrar a un software",
+    "seoTitle": "Formatos y datos para migrar software en Costa Rica | Asystec",
+    "description": "Matriz de datos y formatos para evaluar una migración a Asystec POS, Factura Pro o Cobros Pro: Excel, CSV, catálogo, contactos, saldos e historial.",
+    "eyebrow": "Guía de migración",
+    "heroTitle": "Qué datos y formatos preparar para migrar a Asystec",
+    "answer": "Separá el formato de origen del mecanismo de importación del sistema nuevo. Asystec POS documenta importación masiva de productos y clientes mediante una plantilla y análisis de filas; los demás formatos, productos y conectores deben verificarse con una muestra antes de confirmar la migración. El historial de comprobantes puede mantenerse como archivo de consulta cuando no se confirma una carga operativa.",
+    "intro": "Esta matriz sirve para preparar una migración de manera verificable. No afirma que todo se importe directamente, ni que exista una integración automática con cada sistema. La primera prueba usa registros ficticios o anonimizados.",
+    "primaryCta": {
+      "label": "Coordinar revisión de una muestra",
+      "href": "/contact#coordinar-demo"
+    },
+    "secondaryCta": {
+      "label": "Ver guía de migración POS",
+      "href": "/guias/como-migrar-sistema-pos"
+    },
+    "highlights": [
+      "Excel y CSV pueden ser fuentes de preparación, no equivalen a formatos nativos confirmados.",
+      "Plantilla de productos y clientes POS documentada; comprobar versión y columnas.",
+      "Los saldos e inventarios se concilian antes de aceptar cualquier carga.",
+      "Conservar comprobantes históricos sin emitirlos de nuevo."
+    ],
+    "modules": [
+      "Excel (.xlsx) y CSV",
+      "Catálogo y contactos",
+      "Existencias por ubicación",
+      "Saldos por documento",
+      "XML, respuesta y PDF",
+      "Resultado de prueba y archivo histórico"
+    ],
+    "sections": [
+      {
+        "title": "Separá origen y destino",
+        "body": "Anotá desde qué sistema salen los datos, en qué formato se pueden exportar y qué campos hay que transformar. No necesitamos una base completa, contraseñas o archivos con datos de clientes en el contacto inicial.",
+        "items": [
+          "Excel (.xlsx): preparar una copia con códigos e identificaciones como texto, columnas claras y encabezados consistentes.",
+          "CSV: comprobar delimitador, codificación y ceros iniciales; convertir a la plantilla admitida si hace falta. No afirmar carga directa.",
+          "Otro sistema: solicitar un archivo de muestra, su diccionario de columnas y el permiso para exportarlo. Conector directo no confirmado."
+        ]
+      },
+      {
+        "title": "Método de validación antes del corte",
+        "body": "Acordá el resultado esperado por cada tipo de dato y registrá filas válidas, rechazadas o que requieren revisión. Solo se carga el lote definitivo cuando la muestra y los totales acordados pasan la prueba.",
+        "items": [
+          "Catálogo: probar duplicados, códigos, costo, precio, unidad, CABYS e impuesto cuando corresponda.",
+          "Contactos: verificar identificación, nombre, dirección y coincidencias; no reemplazar registros por nombre solamente.",
+          "Inventario y saldos: comparar por ubicación, moneda y documento; separar pendientes del saldo histórico.",
+          "Historial: enumerar XML, respuestas y PDF conservados, revisar que se puedan consultar y evitar duplicar movimientos o comprobantes."
+        ]
+      }
+    ],
+    "decisionTable": {
+      "title": "Matriz de datos por producto y origen",
+      "body": "Documentado significa que existe un flujo en las fuentes oficiales; no equivale a una prueba de la versión instalada ni a un compromiso de servicio. No confirmado indica que primero se revisará el archivo y el mecanismo disponible.",
+      "headers": {
+        "factor": "Producto / dato",
+        "question": "Formato o alcance",
+        "impact": "Requisito y método de validación"
+      },
+      "rows": [
+        {
+          "factor": "Asystec POS · catálogo",
+          "question": "Documentado: importación masiva con plantilla. Excel (.xlsx) como fuente; CSV directo no confirmado.",
+          "impact": "Descargar plantilla de la versión instalada, mapear códigos, precio, costo y datos fiscales; analizar filas y validar productos de prueba."
+        },
+        {
+          "factor": "Asystec POS · clientes",
+          "question": "Documentado: importación masiva con plantilla. Excel como origen, otros formatos directos no confirmados.",
+          "impact": "Probar registros ficticios con identificación, contacto y datos fiscales; verificar duplicados, filas válidas y rechazadas antes de aplicar."
+        },
+        {
+          "factor": "Asystec POS · inventario",
+          "question": "Ajustes de existencia documentados. Migración masiva de cantidades y movimientos: no confirmada.",
+          "impact": "Separar catálogo de stock. Conciliar conteo por ubicación, costo y fecha; probar el ajuste y su reporte sin asumir importación de históricos."
+        },
+        {
+          "factor": "Factura Pro · catálogo y contactos",
+          "question": "Gestión documentada. Importación directa de Excel, CSV u otros sistemas: no confirmada.",
+          "impact": "Revisar ejemplo de clientes, productos, impuestos y CABYS; probar mecanismo de alta/carga en ambiente de calidad y comparar registros."
+        },
+        {
+          "factor": "Cobros Pro · clientes, cuentas y saldos",
+          "question": "Gestión de clientes documentada. Importación de saldos, facturas o CSV/Excel: no confirmada.",
+          "impact": "Preparar muestra ficticia por cliente, moneda, documento, abonos y vencimientos. Conciliar saldo inicial y evitar duplicar pagos; acordar mecanismo de carga."
+        },
+        {
+          "factor": "Comprobantes históricos · cualquiera",
+          "question": "XML, respuesta y PDF: conservar como archivo consultable; reimportación operativa no confirmada.",
+          "impact": "Inventariar claves y estados, comparar conteos y abrir una muestra. No emitir otra vez documentos históricos ni registrar dos veces pagos."
+        },
+        {
+          "factor": "Otro POS / ERP / plataforma",
+          "question": "No confirmado como integración directa. Excel, CSV o exportación estructurada pueden ser fuentes a evaluar.",
+          "impact": "Aportar formato, diccionario de campos y muestra anonimizada; validar transformación y destino. Cotizar por separado integraciones o limpieza adicional."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "¿Puedo migrar desde Excel o CSV sin preparar columnas?",
+        "answer": "No lo presupongás. Primero se revisa la estructura de la fuente y se compara con la plantilla o mecanismo disponible en el producto. Una muestra pequeña permite detectar diferencias antes de mover datos reales."
+      },
+      {
+        "question": "¿Se pueden trasladar todas las facturas históricas?",
+        "answer": "No está confirmado como carga operativa universal. Conservá los XML, respuestas de Hacienda, PDF y comprobantes en un archivo seguro para consulta y acordá qué información realmente necesita el sistema nuevo."
+      },
+      {
+        "question": "¿Cómo sé qué filas se importaron?",
+        "answer": "En el flujo POS documentado se analiza el archivo antes de aplicar filas válidas. Para cada producto acordá una prueba, el conteo de filas válidas y rechazadas, y un reporte de conciliación antes de aceptar la carga."
+      }
+    ],
+    "related": [
+      {
+        "label": "Guía de migración POS",
+        "href": "/guias/como-migrar-sistema-pos"
+      },
+      {
+        "label": "Guía para cambiar de facturador",
+        "href": "/guias/como-cambiar-sistema-facturacion-electronica"
+      },
+      {
+        "label": "Asystec POS",
+        "href": "/asystec-pos"
+      },
+      {
+        "label": "Factura Pro",
+        "href": "/facturacionapp"
+      },
+      {
+        "label": "Cobros Pro",
+        "href": "/cobrosapp"
+      },
+      {
+        "label": "Documentación POS: catálogo e inventario",
+        "href": "https://asystec.gitbook.io/pos/guias-operativas/catalog-and-inventory"
+      },
+      {
+        "label": "Documentación Factura Pro",
+        "href": "https://docs.facturacionapp.com/"
+      },
+      {
+        "label": "Documentación Cobros Pro: clientes",
+        "href": "https://docs.cobrosapp.com/modulos/clientes"
+      }
+    ],
+    "relatedTitle": "Guías y fuentes oficiales",
+    "relatedIntro": "Consultá los flujos documentados y solicitá una prueba específica si el formato no está confirmado.",
+    "finalCta": {
+      "title": "Revisemos qué necesitás migrar",
+      "body": "Describí el sistema de origen, los datos que necesitás conservar y el formato disponible. No compartás archivos con datos de clientes, certificados ni contraseñas en este formulario. El alcance de migración se confirma tras la muestra.",
+      "primary": {
+        "label": "Coordinar diagnóstico",
+        "href": "/contact#coordinar-demo"
+      }
+    }
+  },
+  {
     ...guide(
       'factura-electronica-costa-rica-requisitos',
       'Factura electronica en Costa Rica 2026: requisitos para pymes',
@@ -3092,6 +3252,7 @@ export const guidePages: LandingPageData[] = [
       },
     },
     related: [
+      { label: 'Matriz de datos y formatos de migración', href: '/guias/formatos-datos-migracion-software' },
       { label: 'Factura Pro', href: '/facturacionapp' },
       { label: 'Software de facturacion electronica', href: '/soluciones/facturacion-electronica' },
       { label: 'Requisitos de factura electronica', href: '/guias/factura-electronica-costa-rica-requisitos' },
