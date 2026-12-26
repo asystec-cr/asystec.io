@@ -1465,6 +1465,7 @@ export const solutionPages: LandingPageData[] = [
       { label: 'Asystec POS', href: '/asystec-pos' },
       { label: 'Sistema POS', href: '/soluciones/pos' },
       { label: 'Alternativas a Excel', href: '/guias/alternativas-excel-inventario' },
+      { label: 'Cómo reducir diferencias de inventario', href: '/guias/como-reducir-diferencias-inventario' },
       { label: 'Ferreterias', href: '/industrias/ferreterias' },
       { label: 'Minisuper', href: '/industrias/minisuper' },
       { label: 'Restaurantes', href: '/industrias/restaurantes' },

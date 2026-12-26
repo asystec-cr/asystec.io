@@ -1,5 +1,6 @@
 import { productDemoHref } from '~/shared/marketing/demo-contact.mjs';
 import CommercialLanding from '~/components/seo/CommercialLanding';
+import CobrosAbonoDemo from '~/components/widgets/CobrosAbonoDemo';
 import { getPortfolioPage } from '~/shared/data/seo-landings.data';
 import { buildPageMetadata } from '~/utils/seo';
 
@@ -18,6 +19,6 @@ const pageWithDemo = {
   finalCta: page.finalCta && { ...page.finalCta, primary: { ...page.finalCta.primary, href: demoHref } },
 };
 
-const Page = () => <CommercialLanding page={pageWithDemo} />;
+const Page = () => <CommercialLanding page={pageWithDemo} afterHero={<CobrosAbonoDemo />} />;
 
 export default Page;

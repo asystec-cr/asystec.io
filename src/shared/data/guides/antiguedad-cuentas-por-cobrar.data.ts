@@ -1,7 +1,8 @@
+import { productDemoHref } from '../../marketing/demo-contact.mjs';
 import type { LandingLink, LandingPageData } from '../seo-landings.data';
 
 const slug = 'reporte-antiguedad-cuentas-por-cobrar';
-const demo = { label: 'Pedí una demo de Cobros Pro', href: '/contact' };
+const demo = { label: 'Pedí una demo de Cobros Pro', href: productDemoHref('cobros-pro') };
 const product = { label: 'Conocé Cobros Pro', href: '/cobrosapp' };
 
 export const agingGuideLink: LandingLink = {
