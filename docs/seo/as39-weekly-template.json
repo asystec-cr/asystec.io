@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "previous": {
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "sources": {},
+    "segments": [
+      {
+        "country": "CR",
+        "product": "ALL",
+        "route": "ALL",
+        "impressions": null,
+        "searchClicks": null,
+        "organicSessions": null,
+        "whatsappClicks": null,
+        "conversations": null,
+        "qualifiedBusinesses": null,
+        "organicQualifiedBusinesses": null,
+        "unknownOriginBusinesses": null,
+        "cohort": null
+      }
+    ]
+  },
+  "current": {
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "sources": {},
+    "segments": [
+      {
+        "country": "CR",
+        "product": "ALL",
+        "route": "ALL",
+        "impressions": null,
+        "searchClicks": null,
+        "organicSessions": null,
+        "whatsappClicks": null,
+        "conversations": null,
+        "qualifiedBusinesses": null,
+        "organicQualifiedBusinesses": null,
+        "unknownOriginBusinesses": null,
+        "cohort": null
+      }
+    ]
+  }
+}
