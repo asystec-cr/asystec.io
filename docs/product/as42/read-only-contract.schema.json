@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AS-42 · internal evaluation contract, two existing read-only MCP tools",
+  "description": "Snapshot only. Not an API endpoint, release or authorization. Version as42-eval-v0.1.0; source Cobros Pro 234c46d199159fb5f5371bb0e5f2d1b944464099.",
+  "$defs": {
+    "requestId": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "money": {
+      "type": "string",
+      "pattern": "^-?[0-9]+[.][0-9]{2}$"
+    },
+    "currency": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}$"
+    },
+    "companyInput": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {}
+    },
+    "companyOutput": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "request_id",
+        "name",
+        "timezone"
+      ],
+      "properties": {
+        "request_id": {
+          "$ref": "#/$defs/requestId"
+        },
+        "name": {
+          "type": "string"
+        },
+        "timezone": {
+          "type": "string"
+        }
+      }
+    },
+    "dailyInput": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "date": {
+          "$ref": "#/$defs/date"
+        }
+      }
+    },
+    "dailyOutput": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "request_id",
+        "date",
+        "timezone",
+        "scope",
+        "payment_count",
+        "totals"
+      ],
+      "properties": {
+        "request_id": {
+          "$ref": "#/$defs/requestId"
+        },
+        "date": {
+          "$ref": "#/$defs/date"
+        },
+        "timezone": {
+          "type": "string"
+        },
+        "scope": {
+          "enum": [
+            "personal",
+            "shared"
+          ]
+        },
+        "payment_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "totals": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "currency",
+              "principal",
+              "interest",
+              "late_interest",
+              "total"
+            ],
+            "properties": {
+              "currency": {
+                "$ref": "#/$defs/currency"
+              },
+              "principal": {
+                "$ref": "#/$defs/money"
+              },
+              "interest": {
+                "$ref": "#/$defs/money"
+              },
+              "late_interest": {
+                "$ref": "#/$defs/money"
+              },
+              "total": {
+                "$ref": "#/$defs/money"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
