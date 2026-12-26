@@ -146,6 +146,7 @@ export const retailIndustryPage: LandingPageData = {
     { label: 'Multi-sucursal', href: '/soluciones/multi-sucursal' },
     { label: 'Como elegir un POS', href: '/guias/como-elegir-sistema-pos' },
     { label: 'POS para tienda de ropa', href: '/guias/como-elegir-pos-tienda-ropa' },
+    { label: 'Cómo probar una devolución parcial en el POS', href: '/blog/como-probar-devolucion-parcial-pos' },
     { label: 'Reducir diferencias de inventario', href: '/guias/como-reducir-diferencias-inventario' },
     { label: 'Coordinar demo', href: '/contact' },
   ],

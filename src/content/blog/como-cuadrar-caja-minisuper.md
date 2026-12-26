@@ -42,4 +42,4 @@ Si usás Asystec POS y confirmaste que el problema fue un medio mal registrado, 
 
 Guardá el reporte del turno, el conteo de efectivo, el detalle de tarjeta y las referencias de SINPE necesarias. Anotá por separado cualquier diferencia y quién la va a revisar. Así el siguiente turno recibe un fondo confirmado, sin tener que reconstruir lo que pasó.
 
-**¿Querés probar este cierre con los tres medios de pago?** Conocé [Asystec POS para minisúper](/industrias/minisuper) y [pedí una demo](/contact) con un caso ficticio que se parezca a tu operación.
+**¿Querés probar este cierre con los tres medios de pago?** Conocé [Asystec POS para minisúper](/industrias/minisuper) y [pedí una demo](/contact?producto=asystec-pos#coordinar-demo) con un caso ficticio que se parezca a tu operación.
