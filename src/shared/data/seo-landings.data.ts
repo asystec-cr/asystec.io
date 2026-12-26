@@ -2259,6 +2259,7 @@ export const industryPages: LandingPageData[] = [
       { label: 'Cuanto cuesta un POS', href: '/guias/cuanto-cuesta-un-pos-costa-rica' },
       { label: 'Como elegir un POS', href: '/guias/como-elegir-sistema-pos' },
       { label: 'Cómo cuadrar la caja de un minisúper', href: '/blog/como-cuadrar-caja-minisuper' },
+      { label: 'Caso ficticio: venta, inventario y cierre de caja', href: '/casos#caso-ficticio-minisuper' },
       miniSuperCtas.demo,
     ],
   },
