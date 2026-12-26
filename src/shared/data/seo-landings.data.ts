@@ -2109,6 +2109,160 @@ const industry = (
 });
 
 export const industryPages: LandingPageData[] = [
+  {
+    "slug": "despachos-contables",
+    "path": "/industrias/despachos-contables",
+    "kind": "industry",
+    "schemaType": "Service",
+    "title": "Factura Pro para despachos contables",
+    "seoTitle": "Facturación electrónica para despachos contables en Costa Rica | Asystec",
+    "description": "Evaluá Factura Pro para un despacho contable en Costa Rica: prueba con dos emisores ficticios, acceso por empresa, clientes, comprobantes y reportes. Confirmá el alcance antes de contratar.",
+    "eyebrow": "Despachos contables · Costa Rica",
+    "heroTitle": "Facturación electrónica para despachos que atienden varias empresas",
+    "answer": "Un despacho que prepara comprobantes de varios emisores necesita identificar a nombre de quién trabaja, saber qué puede consultar cada integrante y recuperar documentos y reportes sin mezclar empresas. Factura Pro permite evaluar el flujo de facturación electrónica, clientes, catálogos y reportes. La cantidad de emisores, accesos y condiciones se confirma con una demo y una propuesta escrita.",
+    "intro": "No basta con poder agregar una empresa. Pedí revisar dos emisores ficticios, usuarios con responsabilidades diferentes y un comprobante de muestra ya procesado. Así podés confirmar qué cubre Factura Pro para tu equipo antes de contratar.",
+    "primaryCta": {
+      "label": "Coordinar demo para despachos",
+      "href": "/contact?producto=factura-pro#coordinar-demo",
+      "analyticsLabel": "Demo Factura Pro para despachos contables"
+    },
+    "secondaryCta": {
+      "label": "Preparar consulta por WhatsApp",
+      "href": "https://wa.me/50689754741?text=Hola%20Asystec%2C%20quiero%20coordinar%20una%20demo%20de%20Factura%20Pro%20para%20un%20despacho%20contable.%20Quiero%20revisar%20dos%20emisores%2C%20usuarios%20y%20reportes."
+    },
+    "heroNote": "No enviés credenciales, llaves, PIN ni documentos reales para esta primera revisión.",
+    "highlights": [
+      "Emisor identificado antes de preparar o revisar el documento.",
+      "Permisos de cada persona comprobados con dos empresas ficticias.",
+      "Clientes, comprobantes y reportes sin mezclar contextos.",
+      "Cantidad de emisores, usuarios y costo confirmados por escrito."
+    ],
+    "modules": [
+      "Ficha de emisor y configuración fiscal",
+      "Clientes y productos o servicios",
+      "Borradores y comprobantes de ejemplo",
+      "Usuarios y acceso por empresa",
+      "Consulta de respuestas y reportes",
+      "Cotización de alcance"
+    ],
+    "sections": [
+      {
+        "title": "La prueba que conviene hacer antes de elegir",
+        "body": "Usá dos emisores ficticios, Empresa A y Empresa B, con un mismo servicio de ₡30.000. El monto no identifica el emisor. La demo debe demostrar la separación de datos y alcance de los usuarios, sin emitir ni enviar comprobantes reales.",
+        "items": [
+          "Preparar un borrador de A y otro de B; revisar identificación y nombre del emisor antes de confirmar.",
+          "Crear o consultar un cliente de muestra y comparar cómo se conserva su contexto por empresa.",
+          "Probar una persona autorizada para A y no para B, y una persona autorizada para revisar ambas cuando corresponda.",
+          "Consultar un ejemplo ya procesado y su respuesta existente; no reenviar el comprobante."
+        ]
+      },
+      {
+        "title": "Qué evaluar para el equipo del despacho",
+        "body": "La documentación de Factura Pro cubre comprobantes electrónicos, gestión de clientes y proveedores y reportes. Para atender varias empresas conviene confirmar en la versión correspondiente cómo se cambian emisores, qué permisos hay y qué controles necesita cada integrante.",
+        "items": [
+          "Cantidad de empresas o emisores distintos y personas que preparan o revisan comprobantes.",
+          "Qué información, catálogo y reportes necesita cada empresa y quién tiene acceso autorizado.",
+          "Separar acceso a comprobantes de tareas de contabilidad, declaraciones y conciliaciones.",
+          "Registrar las pruebas que pasaron y las que faltan antes de cotizar."
+        ]
+      },
+      {
+        "title": "Alcance comercial sin sorpresas",
+        "body": "Pedí una propuesta con emisores, usuarios, documentos, soporte, migración y otros servicios identificados por escrito. No asumás que un plan incluye emisores ilimitados, contabilidad integral, declaración de impuestos ni conciliación bancaria; si son necesarios, evaluarlos como requisitos separados.",
+        "items": [
+          "Confirmar qué cantidad de emisores, usuarios y comprobantes cubre la oferta.",
+          "Precisar vigencia, IVA aplicable, soporte y límites del plan.",
+          "Evaluar migración, integraciones y reportes adicionales por separado."
+        ]
+      }
+    ],
+    "decisionTable": {
+      "title": "Cinco comprobaciones para una demo de despacho",
+      "body": "Usá este checklist durante la demostración. No marca capacidades como aprobadas si no se han comprobado en un ambiente aislado.",
+      "headers": {
+        "factor": "Flujo",
+        "question": "Qué pedir que se pruebe",
+        "impact": "Resultado esperado"
+      },
+      "rows": [
+        {
+          "factor": "Dos emisores",
+          "question": "¿Se puede revisar emisor A o B en el borrador antes de confirmar?",
+          "impact": "Identidad fiscal correcta por documento; sin emisión real."
+        },
+        {
+          "factor": "Clientes y catálogo",
+          "question": "¿Dónde está el cliente ficticio y el servicio de cada ejemplo?",
+          "impact": "Datos identificables sin mezclar contexto de empresas."
+        },
+        {
+          "factor": "Equipo y acceso",
+          "question": "¿Una persona autorizada solo para A tiene impedido acceder a B?",
+          "impact": "Prueba con roles separados; confirmar modalidad de acceso y límites."
+        },
+        {
+          "factor": "Comprobante y respuesta",
+          "question": "¿Se puede localizar un documento de muestra y su respuesta por clave y emisor?",
+          "impact": "Trazabilidad verificable sin reenviar ni confundir ausencia de respuesta con aceptación."
+        },
+        {
+          "factor": "Oferta",
+          "question": "¿Qué emisores, usuarios, documentos y soporte comprende el plan?",
+          "impact": "Términos escritos; no asumir ilimitados, contabilidad o banca."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "¿Factura Pro sirve para un despacho con varios emisores?",
+        "answer": "Podés evaluar la facturación electrónica, clientes, catálogo y reportes con dos emisores ficticios. La demo debe comprobar los mecanismos y límites de acceso de la versión y oferta concretas; no presupone una cuenta ilimitada."
+      },
+      {
+        "question": "¿Incluye contabilidad integral o conciliación de bancos?",
+        "answer": "No deben darse por incluidas. Factura Pro se presenta como software de facturación electrónica; cualquier requisito contable, conciliación, declaración o integración se confirma y cotiza por separado."
+      },
+      {
+        "question": "¿Puedo llevar datos de clientes para la demo?",
+        "answer": "Para empezar basta describir cuántas empresas atiende tu equipo y usar ejemplos ficticios. No enviés contraseñas, identificaciones privadas, certificados ni documentos reales por el formulario."
+      }
+    ],
+    "related": [
+      {
+        "label": "Factura Pro",
+        "href": "/facturacionapp"
+      },
+      {
+        "label": "Prueba de facturación con dos emisores",
+        "href": "/blog/facturacion-electronica-varias-empresas"
+      },
+      {
+        "label": "Servicios profesionales",
+        "href": "/industrias/servicios-profesionales"
+      },
+      {
+        "label": "Guía de cambio de facturador",
+        "href": "/guias/como-cambiar-sistema-facturacion-electronica"
+      },
+      {
+        "label": "Documentación oficial Factura Pro",
+        "href": "https://docs.facturacionapp.com/"
+      }
+    ],
+    "relatedTitle": "Prepará la demostración con estas guías",
+    "relatedIntro": "La prueba de dos emisores es un ejercicio para verificar capacidades y permisos, no una afirmación de accesos ya probados.",
+    "finalCta": {
+      "title": "Coordiná una demo enfocada en tu despacho",
+      "body": "Indicá cuántos emisores atienden, cuántas personas trabajan con ellos y qué comprobantes o reportes quieren revisar. Empecemos con dos ejemplos ficticios, sin enviar datos privados. El alcance y la cotización se confirman después.",
+      "primary": {
+        "label": "Coordinar demo Factura Pro para despachos",
+        "href": "/contact?producto=factura-pro#coordinar-demo"
+      },
+      "secondary": {
+        "label": "Preparar consulta del despacho",
+        "href": "https://wa.me/50689754741?text=Hola%20Asystec%2C%20quiero%20coordinar%20una%20demo%20de%20Factura%20Pro%20para%20un%20despacho%20contable.%20Quiero%20revisar%20dos%20emisores%2C%20usuarios%20y%20reportes."
+      }
+    }
+  },
   industry(
     'restaurantes',
     'Sistema POS para restaurantes',
