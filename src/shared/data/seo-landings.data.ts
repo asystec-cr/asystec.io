@@ -1464,6 +1464,7 @@ export const solutionPages: LandingPageData[] = [
       { label: 'Asystec POS', href: '/asystec-pos' },
       { label: 'Sistema POS', href: '/soluciones/pos' },
       { label: 'Alternativas a Excel', href: '/guias/alternativas-excel-inventario' },
+      { label: 'Cómo reducir diferencias de inventario', href: '/guias/como-reducir-diferencias-inventario' },
       { label: 'Ferreterias', href: '/industrias/ferreterias' },
       { label: 'Minisuper', href: '/industrias/minisuper' },
       { label: 'Restaurantes', href: '/industrias/restaurantes' },
@@ -3293,6 +3294,18 @@ export const guidePages: LandingPageData[] = [
     ],
     sections: [
       {
+        title: 'Cómo preparar una migración asistida con Asystec',
+        body: 'Empezá coordinando una demo de Asystec POS para identificar el alcance. No hace falta enviar una base de datos completa ni contraseñas para la primera conversación. El equipo del negocio y Asystec deben acordar qué se puede hacer, quién lo hará, qué se entregará y qué requiere cotización antes de comenzar.',
+        items: [
+          'Diagnóstico: el negocio explica su sistema actual, sus sucursales y qué datos necesita para operar. Resultado: alcance inicial y fuentes identificadas.',
+          'Muestra y mapeo: usar unos registros ficticios o anonimizados para revisar columnas, códigos y reglas. Resultado: campos compatibles, transformaciones y excepciones por resolver.',
+          'Importación de prueba: confirmar primero el formato admitido, responsables y entorno de prueba. Resultado: filas aceptadas, rechazadas y pendientes; no cargar en producción por defecto.',
+          'Validación conjunta: comparar conteos, saldos y existencias con la referencia acordada. Resultado: diferencias revisadas y aceptación explícita antes del corte.',
+          'Capacitación y corte: acordar escenarios, responsables, respaldo, horario y condiciones para iniciar la operación. Resultado: lista de comprobaciones y pendientes para soporte.',
+          'Cotización: después de revisar fuentes, volumen y complejidad se confirma por escrito el alcance, costo y disponibilidad. Historial completo, limpieza de archivos, integraciones y desarrollo adicional no se presuponen incluidos.',
+        ],
+      },
+      {
         title: 'Haz un inventario de datos y procesos',
         body: 'Antes de exportar archivos conviene identificar qué información usa realmente caja, inventario, facturación y gerencia. El objetivo no es copiar todo por inercia, sino separar los datos operativos que deben quedar listos de los historiales que pueden conservarse como consulta o respaldo.',
         items: [
@@ -3404,7 +3417,7 @@ export const guidePages: LandingPageData[] = [
       {
         question: '¿Asystec puede revisar la migración antes de contratar?',
         answer:
-          'Sí. En una demo se puede revisar una muestra real de productos, clientes, saldos e inventario, además del flujo de caja y facturación. Con esa evidencia se define qué puede importarse, qué necesita preparación y qué queda fuera del alcance inicial.',
+          'Sí. Primero coordiná una demo y describí las fuentes y el flujo de operación. Con una muestra ficticia o anonimizada se puede evaluar el mapeo; el alcance, formatos, responsabilidades, costo y plazo se acuerdan por escrito. No se garantiza una importación completa sin validar los datos.',
       },
     ],
     related: [
@@ -3420,8 +3433,8 @@ export const guidePages: LandingPageData[] = [
     ],
     finalCta: {
       title: '¿Estás evaluando cambiar de POS?',
-      body: 'Trae una muestra de productos, clientes, saldos e inventario y explica cómo vende y factura hoy tu negocio. Asystec puede ayudarte a convertir esa información en un alcance de migración y una demo verificable.',
-      primary: contactCta,
+      body: 'Explicá cómo vende y factura hoy tu negocio y qué datos necesita conservar. Coordiná la revisión de una muestra ficticia o anonimizada; no enviés archivos con datos de clientes por este formulario. La cotización y el plan se definen después de revisar el alcance.',
+      primary: { label: 'Coordinar diagnóstico de migración POS', href: '/contact?producto=asystec-pos#coordinar-demo' },
       secondary: whatsappCta,
     },
   },
