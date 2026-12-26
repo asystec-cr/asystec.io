@@ -3280,7 +3280,7 @@ export const guidePages: LandingPageData[] = [
       'Esta guía ayuda a dueños y administradores de comercios en Costa Rica a preparar el cambio desde Excel, un POS anterior o controles separados hacia un sistema nuevo, con una ruta verificable para datos, operación, capacitación y continuidad de caja.',
     highlights: [
       'Definir qué se migra antes de prometer una importación completa.',
-      'Probar con una muestra real de productos, clientes, saldos e inventario.',
+      'Probar con una muestra representativa y anonimizada de productos, clientes, saldos e inventario.',
       'Comparar resultados y documentar pendientes antes de la fecha de corte.',
       'Preparar usuarios, respaldo y contingencia para la salida a producción.',
     ],
@@ -3316,8 +3316,8 @@ export const guidePages: LandingPageData[] = [
         ],
       },
       {
-        title: 'Limpia y mapea una muestra real',
-        body: 'Cada sistema organiza columnas, identificadores y reglas de forma distinta. Una muestra pequeña permite detectar códigos duplicados, campos vacíos, impuestos inconsistentes o saldos sin origen antes de preparar el lote completo.',
+        title: 'Limpia y mapea una muestra representativa',
+        body: 'Cada sistema organiza columnas, identificadores y reglas de forma distinta. Una muestra pequeña, ficticia o anonimizada para el diagnóstico inicial, permite detectar códigos duplicados, campos vacíos, impuestos inconsistentes o saldos sin origen antes de preparar el lote completo.',
         items: [
           'Elegir registros representativos, no solo los casos sencillos',
           'Acordar qué campo del origen corresponde a cada campo del destino',
