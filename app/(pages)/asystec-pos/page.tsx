@@ -293,6 +293,10 @@ const Page = () => {
 
         <div className="mt-12 rounded-xl border border-gray-200 bg-white p-6 shadow-sm dark:border-slate-700 dark:bg-slate-800">
           <h2 className="text-2xl font-bold text-gray-900 dark:text-white">Guias para comparar antes de elegir POS</h2>
+          <a href="/casos#caso-ficticio-minisuper" className="mt-3 inline-block text-sm font-semibold text-blue-800 underline dark:text-blue-300"
+            data-analytics-event="cta_navigation" data-analytics-label="POS caso ficticio minisuper">
+            Caso ficticio: una venta, el inventario y el cierre de caja
+          </a>
           <p className="mt-3 text-sm leading-7 text-gray-600 dark:text-slate-300">
             Si estas comparando proveedores, lleva estas preguntas a la demo para revisar continuidad, facturacion,
             inventario, soporte y crecimiento antes de decidir.

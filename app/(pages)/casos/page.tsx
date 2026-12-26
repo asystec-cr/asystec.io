@@ -418,6 +418,65 @@ const Page = () => (
         </div>
       </section>
 
+      <section id="caso-ficticio-minisuper" aria-labelledby="caso-minisuper-titulo" className="scroll-mt-24 py-12 md:py-16">
+        <div className="mx-auto max-w-7xl px-4 md:px-6">
+          <div className="max-w-3xl">
+            <p className="text-sm font-semibold uppercase tracking-wide text-emerald-700 dark:text-emerald-300">
+              Caso ficticio · ejemplo de evaluación
+            </p>
+            <h2 id="caso-minisuper-titulo" className="mt-2 text-2xl font-bold md:text-3xl">
+              Minisúper: de una venta a la revisión de inventario y caja
+            </h2>
+            <p className="mt-3 text-base leading-8 text-neutral-700 dark:text-slate-300">
+              Imaginá un minisúper costarricense que registra sus ventas, pero al cierre no sabe por qué su efectivo
+              y sus existencias no coinciden. Este ejercicio usa números inventados para ilustrar una prueba que podés
+              pedir en una demo de Asystec POS; no es un cliente real, un testimonio ni un resultado medido.
+            </p>
+          </div>
+          <ol className="mt-7 grid gap-4 lg:grid-cols-3">
+            {[
+              {
+                title: '1. Situación inicial',
+                body: 'Un producto de ejemplo tiene 24 unidades registradas, cuesta ₡800 y la caja inicia con ₡10.000 en efectivo.',
+                result: 'Existencia inicial: 24 · Fondo inicial: ₡10.000',
+              },
+              {
+                title: '2. Flujo por probar',
+                body: 'En una demo aislada, buscar el producto por código y simular la venta de tres unidades en efectivo. No generar un comprobante fiscal real.',
+                result: '3 × ₡800 = ₡2.400 · Existencia esperada: 21',
+              },
+              {
+                title: '3. Conciliar antes de ajustar',
+                body: 'Si el conteo de muestra encuentra 20 unidades y ₡12.350 en caja, comparar con los valores esperados: 21 unidades y ₡12.400. Investigar la diferencia sin ocultarla ni ajustar automáticamente.',
+                result: 'Diferencia de inventario: −1 unidad · Efectivo: −₡50',
+              },
+            ].map((step) => (
+              <li key={step.title} className="flex min-w-0 flex-col rounded-md border border-neutral-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-950">
+                <h3 className="text-lg font-bold">{step.title}</h3>
+                <p className="mt-3 flex-1 text-sm leading-7 text-neutral-700 dark:text-slate-300">{step.body}</p>
+                <p className="mt-4 rounded-md bg-neutral-100 p-3 text-sm font-semibold text-neutral-900 dark:bg-slate-900 dark:text-white">{step.result}</p>
+              </li>
+            ))}
+          </ol>
+          <p className="mt-5 text-sm leading-7 text-neutral-700 dark:text-slate-300">
+            Resultado esperado: poder explicar la venta, el saldo y cada diferencia con el historial disponible.
+            Los cálculos son ilustrativos, no evidencia de una implementación ni de ahorros de tiempo. Confirmá
+            qué movimientos, reportes y permisos incluye tu versión antes de contratar.
+          </p>
+          <div className="mt-5 flex flex-wrap gap-3">
+            <Link href="/contact?producto=asystec-pos#coordinar-demo"
+              data-analytics-event="cta_demo"
+              data-analytics-label="Caso ficticio minisuper a demo POS"
+              data-analytics-location="caso_ficticio_minisuper"
+              className="inline-flex items-center justify-center rounded-md bg-neutral-950 px-5 py-3 text-sm font-semibold text-white transition hover:bg-neutral-800 dark:bg-white dark:text-neutral-950 dark:hover:bg-neutral-200">
+              Coordinar demo de este caso
+            </Link>
+            <CaseLink href="/asystec-pos" label="Ver Asystec POS" />
+            <CaseLink href="/industrias/minisuper" label="Ver POS para minisúper" />
+          </div>
+        </div>
+      </section>
+
       <section className="py-12 md:py-16">
         <div className="mx-auto max-w-7xl px-4 md:px-6">
           <div className="max-w-3xl">
