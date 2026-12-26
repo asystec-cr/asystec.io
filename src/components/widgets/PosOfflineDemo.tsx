@@ -98,6 +98,11 @@ const PosOfflineDemo = () => {
         La venta local y la aceptación fiscal son estados distintos. El envío, la consulta de respuesta y otros
         servicios externos requieren conexión. Confirmá el flujo de contingencia que corresponde a tu negocio.
       </p>
+      <p className="mt-3 text-sm">
+        <a className="font-semibold text-blue-800 underline underline-offset-4 dark:text-blue-200" href="/recursos/microtutoriales-asystec.html#cierre">
+          Practicá el cierre y la preparación de un catálogo con microtutoriales
+        </a>
+      </p>
     </section>
   );
 };
