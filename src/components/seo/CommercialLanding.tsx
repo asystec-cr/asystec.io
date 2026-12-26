@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import type { ReactNode } from 'react';
 import type { LandingPageData } from '~/shared/data/seo-landings.data';
 import { buildLandingSchemas } from '~/utils/seo';
 import JsonLd from './JsonLd';
@@ -6,6 +7,7 @@ import PosImageCarousel from '../widgets/PosImageCarousel';
 
 type CommercialLandingProps = {
   page: LandingPageData;
+  afterHero?: ReactNode;
 };
 
 const getEventName = (href: string) => {
@@ -67,7 +69,7 @@ const LandingLink = ({
   );
 };
 
-const CommercialLanding = ({ page }: CommercialLandingProps) => {
+const CommercialLanding = ({ page, afterHero }: CommercialLandingProps) => {
   return (
     <>
       <JsonLd data={buildLandingSchemas(page)} />
@@ -109,6 +111,8 @@ const CommercialLanding = ({ page }: CommercialLandingProps) => {
             )}
           </div>
         </section>
+
+        {afterHero && <div className="mx-auto max-w-7xl px-4 py-10 md:px-6">{afterHero}</div>}
 
         <section className="py-12 md:py-16">
           <div className="mx-auto grid max-w-7xl gap-8 px-4 md:px-6 lg:grid-cols-[0.9fr_1.1fr]">

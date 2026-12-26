@@ -1,5 +1,6 @@
 import { agingGuideLink, agingGuidePage } from './guides/antiguedad-cuentas-por-cobrar.data';
 import { leadDemoHref, websiteLeadMessage } from '../marketing/hardware-lead';
+import { productDemoHref } from '../marketing/demo-contact.mjs';
 import { restauranteProProductPage } from './products/restaurante-pro.data';
 
 export type FaqItem = {
@@ -559,7 +560,7 @@ export const portfolioPages: LandingPageData[] = [
     answer:
       'Cobros Pro es el software web de Asystec para administrar clientes, créditos, pagos, saldos, estados de cuenta y reportes de cobranza. Ayuda a que ventas, cobros y administración consulten la misma cartera sin depender de hojas o controles separados.',
     intro:
-      'La demo parte de ejemplos reales de cartera para revisar como se registran creditos y pagos, que debe mostrar cada estado de cuenta y cuales reportes necesita el equipo antes de confirmar el alcance.',
+      'En la primera demo usamos ejemplos ficticios de tu flujo de cobro. Revisamos abonos, saldos y estados de cuenta sin que tengás que compartir facturas ni comprobantes reales.',
     primaryCta: contactCta,
     secondaryCta: {
       label: 'Continuar en WhatsApp',
@@ -601,7 +602,7 @@ export const portfolioPages: LandingPageData[] = [
       },
       {
         title: 'Registra pagos y conserva el historial',
-        body: 'Un control de cobros necesita explicar que se pago y que sigue pendiente. Relacionar pagos y abonos con el cliente ayuda a mantener un saldo comprensible sin reconstruir movimientos manualmente.',
+        body: 'Probá con una factura ficticia de ₡48.000 y un abono de ₡18.000: el estado de cuenta debería mostrar el abono y dejar ₡30.000 pendientes. Compará ese saldo con el detalle de la factura. Si el abono ya aparece en el historial, no lo registrés otra vez para cuadrar el saldo.',
         items: [
           'Pagos y abonos asociados con el cliente',
           'Movimientos disponibles para revisar diferencias',
@@ -621,7 +622,7 @@ export const portfolioPages: LandingPageData[] = [
       },
       {
         title: 'Valida el alcance antes de implementar',
-        body: 'La demo debe usar ejemplos reales para separar lo que ya cubre Cobros Pro de cualquier configuracion, integracion o desarrollo adicional que necesite la operacion.',
+        body: 'Con casos ficticios que representen tu operación, confirmamos qué cubre Cobros Pro y qué requeriría configuración, integración o desarrollo adicional.',
         items: [
           'Cantidad de clientes, creditos y usuarios',
           'Reglas de pagos parciales y ajustes',
@@ -681,7 +682,7 @@ export const portfolioPages: LandingPageData[] = [
       {
         question: 'Cobros Pro genera estados de cuenta?',
         answer:
-          'Los estados de cuenta forman parte del alcance publicado. Conviene llevar un ejemplo a la demo para validar periodos, movimientos, datos del cliente y formato necesario.',
+          'Los estados de cuenta forman parte del alcance publicado. Llevá un ejemplo ficticio a la demo para revisar períodos, movimientos, campos y formato, sin exponer datos de clientes.',
       },
       {
         question: 'Cobros Pro envia recordatorios por WhatsApp o correo?',
@@ -708,8 +709,8 @@ export const portfolioPages: LandingPageData[] = [
       { label: 'Casos y portafolio', href: '/casos' },
     ],
     finalCta: {
-      title: 'Prueba Cobros Pro con una muestra de tu cartera',
-      body: 'Revisemos clientes, creditos, pagos, saldos, estados de cuenta, usuarios y reportes para confirmar que cubre el producto y que requiere alcance adicional. Si continuás en WhatsApp, revisá y enviá el mensaje ahí.',
+      title: 'Probá Cobros Pro con un ejemplo ficticio',
+      body: 'Revisá con un ejemplo ficticio qué cubre Cobros Pro y qué requiere configuración o trabajo adicional. Si continuás en WhatsApp, revisá y enviá el mensaje ahí.',
       primary: contactCta,
       secondary: {
         label: 'Continuar en WhatsApp',
@@ -1629,12 +1630,12 @@ export const solutionPages: LandingPageData[] = [
       'Una pyme en Costa Rica necesita controlar cuentas por cobrar cuando vende a credito, acepta pagos parciales o debe dar seguimiento a clientes con saldos pendientes. El objetivo es saber quien debe, cuanto debe, que se pago, que esta vencido y que accion comercial sigue.',
     intro:
       'Asystec ayuda a negocios que necesitan ordenar clientes, creditos, pagos, estados de cuenta y reportes de cobranza desde Cobros Pro, una integracion con POS/facturacion o una plataforma ajustada al flujo real.',
-    primaryCta: contactCta,
+    primaryCta: { ...contactCta, href: productDemoHref('cobros-pro') },
     secondaryCta: whatsappCta,
     highlights: [
       'Consultar quién debe, cuánto debe y qué movimientos tiene cada cuenta.',
       'Conectar cobranza con clientes, pagos, saldos, reportes y gerencia.',
-      'Preparar una demo con cartera actual, reglas de pago y estados de cuenta.',
+      'Preparar una demo con saldos ficticios, reglas de pago y estados de cuenta.',
       'Comparar Cobros Pro con las necesidades de seguimiento de la cartera.',
     ],
     modules: [
@@ -1678,7 +1679,7 @@ export const solutionPages: LandingPageData[] = [
       },
       {
         title: 'Como preparar una demo de cuentas por cobrar',
-        body: 'Una demo util debe revisar ejemplos reales de clientes, saldos y pagos. Asi se define si conviene Cobros Pro, una integracion o una plataforma a medida para el proceso de cobranza.',
+        body: 'Para la demo, prepará tres facturas ficticias: una por vencer, una vencida sin abonos y una vencida con un pago parcial. Compará cuánto queda pendiente y cuánto está vencido. No hace falta compartir nombres, cédulas ni comprobantes reales.',
         items: [
           'Cantidad de clientes con credito o saldos activos',
           'Formas de pago y reglas de abonos parciales',
@@ -1750,7 +1751,7 @@ export const solutionPages: LandingPageData[] = [
       { label: 'Distribuidores', href: '/industrias/distribuidores' },
       { label: 'Gimnasios y fitness', href: '/industrias/gimnasios' },
       { label: 'Plataformas a medida', href: '/plataformas' },
-      { label: 'Coordinar demo', href: '/contact' },
+      { label: 'Coordinar demo', href: productDemoHref('cobros-pro') },
     ],
   },
   {
