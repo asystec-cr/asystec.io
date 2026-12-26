@@ -3999,9 +3999,9 @@ export const guidePages: LandingPageData[] = [
     ...guide(
       'cuanto-cuesta-un-pos-costa-rica',
       'Cuanto cuesta un POS en Costa Rica',
-      'Guia de factores que influyen en el costo de un sistema POS en Costa Rica: usuarios, sucursales, modulos, soporte e integraciones.',
-      'El costo de un POS depende de usuarios, sucursales, modulos, facturacion electronica, soporte, implementacion, migracion e integraciones requeridas. Para comparar bien, una pyme debe pedir una demo con su flujo real de caja, inventario y facturacion.',
-      ['Usuarios', 'Sucursales', 'Modulos', 'Soporte', 'Implementacion', 'Integraciones'],
+      'Guía de costos de un POS en Costa Rica: licencia, cajas, equipo, instalación, migración, soporte e integraciones. Prepará tu cotización sin suponer precios.',
+      'El costo de un POS depende de la licencia, las cajas, los usuarios, las sucursales, el equipo físico, la instalación, la migración, el soporte y las integraciones requeridas. Para comparar opciones, separá los cargos recurrentes, los de una sola vez y los extras que solo se incluyen si la cotización lo confirma.',
+      ['Licencia', 'Cajas y sucursales', 'Equipo físico', 'Implementación', 'Migración', 'Soporte y extras'],
       [
         { label: 'Asystec POS', href: '/asystec-pos' },
         { label: 'Sistema POS', href: '/soluciones/pos' },
@@ -4011,7 +4011,7 @@ export const guidePages: LandingPageData[] = [
     ),
     highlights: [
       'No cotizar solo por precio mensual.',
-      'Separar costo de licencia, implementacion y soporte.',
+      'Separar licencia recurrente, equipo, instalación y servicios adicionales.',
       'Revisar facturacion electronica, inventario y reportes desde la demo.',
       'Validar crecimiento: usuarios, cajas, sucursales e integraciones.',
     ],
@@ -4037,29 +4037,45 @@ export const guidePages: LandingPageData[] = [
         ],
       },
       {
-        title: 'Que preparar antes de pedir demo',
-        body: 'La demo debe revisar el tipo de negocio, cantidad de cajas, usuarios, productos, sucursales, comprobantes, reportes y problemas actuales. Con esos datos se puede estimar mejor si conviene un POS listo, una configuracion especial o una plataforma integrada.',
+        title: 'Qué preparar antes de pedir una cotización',
+        body: 'Anotá el tipo de negocio y las cantidades aproximadas. No hace falta compartir datos de clientes ni contraseñas para una primera cotización; basta con entender la operación y el equipo que ya tenés.',
         items: [
-          'Cantidad de cajas, usuarios y sucursales',
-          'Volumen aproximado de productos y ventas',
-          'Necesidad de facturacion, inventario y reportes',
-          'Sistemas actuales que deben integrarse o reemplazarse',
+          'Cantidad de cajas, usuarios y sucursales, indicando cuántas cajas funcionan al mismo tiempo.',
+          'Equipo disponible por caja: computadora, impresora de recibos, lector de códigos, balanza o gaveta, si aplica.',
+          'Volumen aproximado de productos y ventas; formatos de archivos o sistema de origen para migrar.',
+          'Necesidades de facturación, inventario, reportes, capacitación y conexión con otros sistemas.',
+          'Si necesitás instalación inicial, soporte remoto o en sitio y fechas objetivo de apertura.',
         ],
       },
     ],
     decisionTable: {
       title: 'Factores que mueven el costo de un POS',
-      body: 'Esta tabla ayuda a separar el precio visible del alcance operativo real. Sirve para preparar una demo o una solicitud de cotizacion sin inventar rangos que dependen de cada negocio.',
+      body: 'Pedí un desglose escrito de cargos iniciales, pagos recurrentes y extras opcionales. La tabla enumera conceptos para consultar; no implica que el hardware, la migración o cualquier servicio estén incluidos automáticamente.',
       rows: [
+        {
+          factor: 'Licencia o uso del software',
+          question: '¿La cotización detalla el período de cobro, los módulos y las condiciones de renovación?',
+          impact: 'Permite comparar el costo recurrente y confirmar qué incluye el sistema y qué se cotiza aparte.',
+        },
         {
           factor: 'Cantidad de cajas y usuarios',
           question: 'Cuantas personas venden, administran o revisan reportes?',
           impact: 'Puede cambiar permisos, capacitacion, soporte y configuracion inicial.',
         },
         {
-          factor: 'Inventario y catalogo',
+          factor: 'Equipo físico por caja',
+          question: '¿Qué computadoras, impresoras, lectores, gavetas o dispositivos ya tenés y cuáles necesitás?',
+          impact: 'Confirmá por separado compatibilidad, compra de equipos y cualquier accesorio requerido; no los des por incluidos en la licencia.',
+        },
+        {
+          factor: 'Instalación y capacitación',
+          question: '¿Cuántos equipos necesitan configuración, pruebas y capacitación del personal?',
+          impact: 'Distingue el trabajo de puesta en marcha de los pagos recurrentes; pedí que se indique el alcance y si se cobra por separado.',
+        },
+        {
+          factor: 'Inventario y migración de datos',
           question: 'Cuantos productos, codigos, variantes o bodegas maneja el negocio?',
-          impact: 'Afecta migracion, control de existencias, alertas y reportes de rotacion.',
+          impact: 'Permite estimar la preparación de archivos y la revisión de existencias. Confirmá qué datos se pueden importar y cuáles requieren trabajo adicional.',
         },
         {
           factor: 'Facturacion electronica',
@@ -4070,6 +4086,11 @@ export const guidePages: LandingPageData[] = [
           factor: 'Sucursales o bodegas',
           question: 'Hay mas de un punto de venta o se necesita comparar sedes?',
           impact: 'Requiere permisos, reportes consolidados y control por ubicacion.',
+        },
+        {
+          factor: 'Soporte y extras',
+          question: '¿Qué horario, canal y alcance de soporte necesitás? ¿Hay tareas especiales o visitas adicionales?',
+          impact: 'Ayuda a diferenciar soporte previsto de servicios adicionales; confirmá por escrito las condiciones de ambos.',
         },
         {
           factor: 'Reportes e integraciones',
@@ -4087,7 +4108,7 @@ export const guidePages: LandingPageData[] = [
       {
         question: 'Que deberia incluir una cotizacion de POS?',
         answer:
-          'Deberia separar licencia o uso del sistema, implementacion, migracion de datos, capacitacion, soporte, facturacion electronica, reportes e integraciones necesarias.',
+          'Pedí el desglose por licencia, cantidad de cajas y sucursales, equipo, instalación, migración, capacitación, soporte e integraciones. Indicá qué ya tenés y confirmá qué se incluye, qué se cobra por separado, impuestos aplicables y total por período. No des por incluidos equipos ni extras que no figuren en la oferta.',
       },
       {
         question: 'Cuando conviene pagar por soporte local?',
