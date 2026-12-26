@@ -1,0 +1,25 @@
+{
+  "windowDays": 30,
+  "sourceVerified": false,
+  "coverageComplete": false,
+  "dedupVerified": false,
+  "primaryReasonVerified": false,
+  "reviewedLost": null,
+  "unknownReason": null,
+  "primaryGapCounts": {
+    "reporting": null,
+    "expenses": null,
+    "bankReconciliation": null,
+    "accounting": null,
+    "warehouse": null,
+    "other": null
+  },
+  "gap": "reporting",
+  "pilotRequests": null,
+  "cost12m": null,
+  "incrementalContribution12m": null,
+  "commercialApproved": false,
+  "technicalApproved": false,
+  "privacyApproved": false,
+  "controlsVerified": false
+}
