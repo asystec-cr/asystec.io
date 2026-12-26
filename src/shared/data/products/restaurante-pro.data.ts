@@ -82,6 +82,7 @@ export const restauranteProProductPage: LandingPageData = {
     },
   ],
   related: [
+    { label: 'Probar simulación de mesa, cocina y caja', href: '#demo-mesa-cocina-caja' },
     { label: 'POS para restaurantes', href: '/industrias/restaurantes' },
     { label: 'Asystec POS', href: '/asystec-pos' },
     demoCta,
