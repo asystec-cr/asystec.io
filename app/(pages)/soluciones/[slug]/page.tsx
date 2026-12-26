@@ -1,5 +1,6 @@
 import { notFound } from 'next/navigation';
 import CommercialLanding from '~/components/seo/CommercialLanding';
+import IntegrationCatalog from '~/components/seo/IntegrationCatalog';
 import { multiSucursalSolutionPage } from '~/shared/data/solutions/multi-sucursal.data';
 import { getSolutionPage, solutionPages } from '~/shared/data/seo-landings.data';
 import { buildPageMetadata } from '~/utils/seo';
@@ -32,7 +33,12 @@ const Page = ({ params }: PageProps) => {
     notFound();
   }
 
-  return <CommercialLanding page={page} />;
+  return (
+    <>
+      <CommercialLanding page={page} />
+      {params.slug === 'integraciones' && <IntegrationCatalog />}
+    </>
+  );
 };
 
 export default Page;
