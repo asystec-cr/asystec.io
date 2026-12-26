@@ -1,0 +1,12 @@
+{
+  "interested": null,
+  "completed": null,
+  "activeFit": null,
+  "directMinutes": null,
+  "incidents": null,
+  "coverage": false,
+  "commercialApproved": false,
+  "privacyApproved": false,
+  "isolationVerified": false,
+  "windowComplete": false
+}
