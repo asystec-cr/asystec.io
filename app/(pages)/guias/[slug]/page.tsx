@@ -1,5 +1,6 @@
 import { notFound } from 'next/navigation';
 import CommercialLanding from '~/components/seo/CommercialLanding';
+import InventoryMigrationResource, { InventoryMigrationJump } from '~/components/widgets/InventoryMigrationResource';
 import { getGuidePage, guidePages } from '~/shared/data/seo-landings.data';
 import { buildPageMetadata } from '~/utils/seo';
 
@@ -28,7 +29,15 @@ const Page = ({ params }: PageProps) => {
     notFound();
   }
 
-  return <CommercialLanding page={page} />;
+  const hasInventoryTemplate = ['como-migrar-sistema-pos', 'alternativas-excel-inventario'].includes(params.slug);
+
+  return (
+    <>
+      {hasInventoryTemplate && <InventoryMigrationJump />}
+      <CommercialLanding page={page} />
+      {hasInventoryTemplate && <InventoryMigrationResource migrationGuide={params.slug === 'como-migrar-sistema-pos'} />}
+    </>
+  );
 };
 
 export default Page;
