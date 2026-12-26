@@ -42,4 +42,20 @@ Si usás Asystec POS y confirmaste que el problema fue un medio mal registrado, 
 
 Guardá el reporte del turno, el conteo de efectivo, el detalle de tarjeta y las referencias de SINPE necesarias. Anotá por separado cualquier diferencia y quién la va a revisar. Así el siguiente turno recibe un fondo confirmado, sin tener que reconstruir lo que pasó.
 
-**¿Querés probar este cierre con los tres medios de pago?** Conocé [Asystec POS para minisúper](/industrias/minisuper) y [pedí una demo](/contact?producto=asystec-pos#coordinar-demo) con un caso ficticio que se parezca a tu operación.
+## Preguntas frecuentes sobre el cierre de caja
+
+### ¿Qué monto debo comparar con lo que conté en efectivo?
+
+El saldo esperado del cajón: fondo inicial más entradas de efectivo menos salidas de efectivo que no estén descontadas ya. En el ejemplo son ₡13.000; compararlo contra los ₡9.000 de ventas totales daría una conclusión equivocada.
+
+### ¿Qué pasa si el banco deposita el cobro de tarjeta mañana?
+
+Cerrá el turno comparando los pagos registrados contra las operaciones del datáfono que corresponden a ese turno. Conciliá el depósito cuando se refleje, sin confundir la fecha de la liquidación con la del cobro. Si algo no coincide, anotá qué lote o referencia queda pendiente.
+
+### ¿Un faltante se arregla registrando un ingreso de efectivo?
+
+No. Un ingreso sin dinero recibido oculta la diferencia. Documentá el conteo y los movimientos que revisaste; solo corregí un registro cuando hayas identificado qué se anotó incorrectamente y quién está autorizado a corregirlo.
+
+Si necesitás definir un procedimiento por turnos y responsables, revisá los [controles de apertura y cierre de caja](/soluciones/control-de-caja).
+
+**¿Querés probar este cierre con los tres medios de pago?** Conocé [Asystec POS](/asystec-pos) y el flujo para [minisúper](/industrias/minisuper). [Pedí una demo](/contact?producto=asystec-pos#coordinar-demo) con un caso ficticio que se parezca a tu operación.

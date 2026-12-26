@@ -23,4 +23,20 @@ Imaginá que llevás dos empresas ficticias. Ambas ofrecen el mismo servicio por
 
 Por cada empresa anotá quién prepara, quién puede revisar, cómo se identifica el emisor antes de confirmar y dónde se consulta un comprobante ya procesado. Si algún paso quedó sin demostrar, dejalo como pendiente de validar, aunque el proveedor diga que ya se puede agregar la empresa.
 
+## Preguntas frecuentes al evaluar facturación para varias empresas
+
+### ¿Una sucursal nueva y un emisor diferente requieren la misma prueba?
+
+No. Para una sucursal, probá cómo se identifica la operación dentro del negocio. Para dos empresas ficticias con identificaciones distintas, probá cómo verificás el emisor y cómo se limita el acceso de cada persona. Consultá el alcance real del sistema para cada caso.
+
+### ¿Una persona que prepara documentos para Empresa A puede revisar Empresa B?
+
+Depende del acceso que tenga asignado y de cómo se haya configurado el sistema. En la demo pedí dos usuarios de prueba con autorizaciones diferentes. No des por hecho que abrir una empresa desde la misma pantalla concede acceso a otra.
+
+### ¿Cómo reviso un comprobante existente sin enviarlo de nuevo?
+
+Buscá el documento de muestra por su emisor y clave o identificador. Verificá que la respuesta consultada corresponda exactamente a ese comprobante. Si no está disponible, anotá el estado pendiente y pedí orientación antes de realizar otra acción. Para evaluar el flujo no hace falta usar datos, credenciales ni comprobantes reales.
+
+Si tu equipo también necesita trasladar su historial y configuración desde otro proveedor, consultá la [guía para cambiar de sistema de facturación electrónica](/guias/como-cambiar-sistema-facturacion-electronica).
+
 Para explorar el flujo de comprobantes y reportes, conocé [Factura Pro](/facturacionapp). Si tu equipo trabaja con más de un emisor, [coordiná una demo](/contact?producto=factura-pro#coordinar-demo) y compartí cuántas empresas necesitan atender y qué debe hacer cada persona. Alcanzan ejemplos ficticios.
