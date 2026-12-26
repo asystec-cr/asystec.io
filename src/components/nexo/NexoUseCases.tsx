@@ -71,6 +71,16 @@ export default function NexoUseCases() {
             ¿Qué trabajo le gustaría delegar?
           </h2>
           <p className={styles.intro}>Empiece por una necesidad. Nexo se configura alrededor de su proceso.</p>
+          <a
+            href="#demo-aprobacion-nexo"
+            className={styles.processLink}
+            data-analytics-event="cta_navigation"
+            data-analytics-location="casos-de-uso"
+            data-analytics-label="Ver demo Nexo con aprobación"
+          >
+            Ver el ejemplo completo con aprobación
+            <IconArrowRight size={23} stroke={1.8} aria-hidden="true" />
+          </a>
         </header>
 
         <div role="tablist" aria-label="Áreas de trabajo de Agente Nexo" className={styles.tabs}>
