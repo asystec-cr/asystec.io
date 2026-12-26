@@ -3280,7 +3280,7 @@ export const guidePages: LandingPageData[] = [
       'Esta guía ayuda a dueños y administradores de comercios en Costa Rica a preparar el cambio desde Excel, un POS anterior o controles separados hacia un sistema nuevo, con una ruta verificable para datos, operación, capacitación y continuidad de caja.',
     highlights: [
       'Definir qué se migra antes de prometer una importación completa.',
-      'Probar con una muestra real de productos, clientes, saldos e inventario.',
+      'Probar con una muestra representativa y anonimizada de productos, clientes, saldos e inventario.',
       'Comparar resultados y documentar pendientes antes de la fecha de corte.',
       'Preparar usuarios, respaldo y contingencia para la salida a producción.',
     ],
@@ -3294,6 +3294,18 @@ export const guidePages: LandingPageData[] = [
     ],
     sections: [
       {
+        title: 'Cómo preparar una migración asistida con Asystec',
+        body: 'Empezá coordinando una demo de Asystec POS para identificar el alcance. No hace falta enviar una base de datos completa ni contraseñas para la primera conversación. El equipo del negocio y Asystec deben acordar qué se puede hacer, quién lo hará, qué se entregará y qué requiere cotización antes de comenzar.',
+        items: [
+          'Diagnóstico: el negocio explica su sistema actual, sus sucursales y qué datos necesita para operar. Resultado: alcance inicial y fuentes identificadas.',
+          'Muestra y mapeo: usar unos registros ficticios o anonimizados para revisar columnas, códigos y reglas. Resultado: campos compatibles, transformaciones y excepciones por resolver.',
+          'Importación de prueba: confirmar primero el formato admitido, responsables y entorno de prueba. Resultado: filas aceptadas, rechazadas y pendientes; no cargar en producción por defecto.',
+          'Validación conjunta: comparar conteos, saldos y existencias con la referencia acordada. Resultado: diferencias revisadas y aceptación explícita antes del corte.',
+          'Capacitación y corte: acordar escenarios, responsables, respaldo, horario y condiciones para iniciar la operación. Resultado: lista de comprobaciones y pendientes para soporte.',
+          'Cotización: después de revisar fuentes, volumen y complejidad se confirma por escrito el alcance, costo y disponibilidad. Historial completo, limpieza de archivos, integraciones y desarrollo adicional no se presuponen incluidos.',
+        ],
+      },
+      {
         title: 'Haz un inventario de datos y procesos',
         body: 'Antes de exportar archivos conviene identificar qué información usa realmente caja, inventario, facturación y gerencia. El objetivo no es copiar todo por inercia, sino separar los datos operativos que deben quedar listos de los historiales que pueden conservarse como consulta o respaldo.',
         items: [
@@ -3304,8 +3316,8 @@ export const guidePages: LandingPageData[] = [
         ],
       },
       {
-        title: 'Limpia y mapea una muestra real',
-        body: 'Cada sistema organiza columnas, identificadores y reglas de forma distinta. Una muestra pequeña permite detectar códigos duplicados, campos vacíos, impuestos inconsistentes o saldos sin origen antes de preparar el lote completo.',
+        title: 'Limpia y mapea una muestra representativa',
+        body: 'Cada sistema organiza columnas, identificadores y reglas de forma distinta. Una muestra pequeña, ficticia o anonimizada para el diagnóstico inicial, permite detectar códigos duplicados, campos vacíos, impuestos inconsistentes o saldos sin origen antes de preparar el lote completo.',
         items: [
           'Elegir registros representativos, no solo los casos sencillos',
           'Acordar qué campo del origen corresponde a cada campo del destino',
@@ -3338,6 +3350,7 @@ export const guidePages: LandingPageData[] = [
         body: 'La salida a producción necesita una hora límite para dejar de actualizar el sistema anterior, cargar los datos finales y comenzar a registrar movimientos en el nuevo. El acceso anterior debe conservarse como respaldo hasta confirmar que la operación y los totales acordados son consistentes.',
         items: [
           'Definir responsables, horario de corte y movimientos pendientes',
+          'Si hay traslados en camino, sepáralos del inventario disponible. Ejemplo de prueba: al corte hay 14 unidades en la sucursal A, 8 en B y 6 que ya salieron de A pero aún no llegaron a B. Verifica que B muestre 8 antes de recibirlas y 14 después de registrar la recepción una sola vez; A debe quedar en 14. Acuerda dónde registrar los traslados pendientes si el nuevo POS no permite importarlos.',
           'Respaldar archivos y dejar evidencia de los totales de referencia',
           'Capacitar a caja y administración con escenarios cotidianos',
           'Acordar soporte inicial y qué hacer si una validación falla',
@@ -3404,7 +3417,7 @@ export const guidePages: LandingPageData[] = [
       {
         question: '¿Asystec puede revisar la migración antes de contratar?',
         answer:
-          'Sí. En una demo se puede revisar una muestra real de productos, clientes, saldos e inventario, además del flujo de caja y facturación. Con esa evidencia se define qué puede importarse, qué necesita preparación y qué queda fuera del alcance inicial.',
+          'Sí. Primero coordiná una demo y describí las fuentes y el flujo de operación. Con una muestra ficticia o anonimizada se puede evaluar el mapeo; el alcance, formatos, responsabilidades, costo y plazo se acuerdan por escrito. No se garantiza una importación completa sin validar los datos.',
       },
     ],
     related: [
@@ -3420,8 +3433,8 @@ export const guidePages: LandingPageData[] = [
     ],
     finalCta: {
       title: '¿Estás evaluando cambiar de POS?',
-      body: 'Trae una muestra de productos, clientes, saldos e inventario y explica cómo vende y factura hoy tu negocio. Asystec puede ayudarte a convertir esa información en un alcance de migración y una demo verificable.',
-      primary: contactCta,
+      body: 'Explicá cómo vende y factura hoy tu negocio y qué datos necesita conservar. Coordiná la revisión de una muestra ficticia o anonimizada; no enviés archivos con datos de clientes por este formulario. La cotización y el plan se definen después de revisar el alcance.',
+      primary: { label: 'Coordinar diagnóstico de migración POS', href: '/contact?producto=asystec-pos#coordinar-demo' },
       secondary: whatsappCta,
     },
   },
