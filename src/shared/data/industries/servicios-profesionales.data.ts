@@ -138,6 +138,7 @@ export const serviciosProfesionalesIndustryPage: LandingPageData = {
     },
   ],
   related: [
+    { label: 'Facturación para despachos contables', href: '/industrias/despachos-contables' },
     { label: 'Factura Pro', href: '/facturacionapp' },
     { label: 'Cobros Pro', href: '/cobrosapp' },
     { label: 'CRM', href: '/soluciones/crm' },
