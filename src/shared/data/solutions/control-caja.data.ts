@@ -1,6 +1,8 @@
+import { productDemoHref } from '../../marketing/demo-contact.mjs';
+
 import type { LandingPageData } from '../seo-landings.data';
 
-const contactCta = { label: 'Coordinar demo', href: '/contact' };
+const contactCta = { label: 'Coordinar demo', href: productDemoHref('asystec-pos') };
 const whatsappCta = {
   label: 'Consultar por WhatsApp',
   href: 'https://wa.me/50689754741?text=Hola%20Asystec%2C%20quiero%20evaluar%20un%20sistema%20para%20controlar%20la%20caja%20de%20mi%20negocio.',
@@ -164,6 +166,7 @@ export const controlCajaSolutionPage: LandingPageData = {
     { label: 'Sistema POS para comercios', href: '/soluciones/pos' },
     { label: 'Reportes para pymes', href: '/soluciones/reportes' },
     { label: 'Inventario', href: '/soluciones/inventario' },
+    { label: 'Cómo probar una devolución parcial en el POS', href: '/blog/como-probar-devolucion-parcial-pos' },
     { label: 'Software multi-sucursal', href: '/soluciones/multi-sucursal' },
     { label: 'Cómo elegir un sistema POS', href: '/guias/como-elegir-sistema-pos' },
     { label: 'Cuánto cuesta un POS', href: '/guias/cuanto-cuesta-un-pos-costa-rica' },
