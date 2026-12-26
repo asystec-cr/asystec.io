@@ -17,6 +17,14 @@ export type LandingSection = {
   title: string;
   body: string;
   items?: string[];
+  figure?: {
+    src: string;
+    alt: string;
+    width: number;
+    height: number;
+    caption: string;
+    sourceHref: string;
+  };
 };
 
 export type LandingDecisionRow = {
@@ -2277,7 +2285,7 @@ export const industryPages: LandingPageData[] = [
       'Cuando dos tornillos se parecen en el catálogo, vender el código equivocado afecta la caja y también el inventario. Evalúa cómo Asystec POS registra una venta de mostrador, descuenta existencias y deja el movimiento disponible para revisión.',
     intro:
       'Para la demo, trae dos productos parecidos y una venta típica. Si compras por caja, vendes por unidad o por metro, o manejas varias bodegas, revisemos esas reglas en la configuración que necesitaría tu negocio.',
-    primaryCta: hardwareCtas.demo,
+    primaryCta: { ...hardwareCtas.demo, label: 'Coordinar demo de ferretería', analyticsLabel: 'Ferretería a demo POS' },
     secondaryCta: hardwareCtas.whatsapp,
     highlights: [
       'Catalogo amplio con busqueda rapida',
@@ -2316,6 +2324,24 @@ export const industryPages: LandingPageData[] = [
           'Manejo de inventario por estante, bodega o sucursal',
           'Reportes de ventas, compras, rotacion y faltantes',
         ],
+      },
+      {
+        title: 'Tres escenarios para probar en el mostrador',
+        body: 'Ejemplos con datos ficticios y sin emitir comprobantes fiscales reales. Compará los resultados esperados con lo que permita tu versión y configuración; no son promesas de conversiones automáticas.',
+        items: [
+          'Por unidad: con 30 brocas de un código y otro código parecido, vendé 7 del primero. Deben quedar 23 de ese código, sin afectar el otro.',
+          'Por empaque: si recibís 3 paquetes de 8 discos a ₡3.200 por paquete, el equivalente es 24 discos a ₡400 por unidad antes de impuestos. Confirmá cómo ingresar esa conversión y cómo se rebaja el stock al vender un empaque, si aplica.',
+          'Por medida: si tu operación vende cable por metro, probá un rollo de 15 m y un corte de 2,5 m. El saldo esperado sería 12,5 m; verificá primero que se admitan cantidades fraccionarias, precisión y precio por medida.',
+          'Verificá el código, cantidad, costo, precio de venta, impuesto y movimiento de inventario antes de aprobar cada prueba. Podés usar la guía de ferreterías enlazada abajo como checklist.',
+        ],
+        figure: {
+          src: '/images/pos/pos-catalogo-documentacion.png',
+          alt: 'Captura de la documentación de Asystec POS: catálogo de ejemplo con códigos, precios, costos, stock e IVA',
+          width: 1440,
+          height: 1000,
+          caption: 'Captura de documentación oficial, versión 0.0.48, con productos de ejemplo. Ilustra el catálogo y sus existencias, no demuestra conversión de empaques ni venta por metro.',
+          sourceHref: 'https://asystec.gitbook.io/pos/guias-operativas/catalog-and-inventory',
+        },
       },
     ],
     decisionTable: {
@@ -2382,7 +2408,7 @@ export const industryPages: LandingPageData[] = [
     finalCta: {
       title: 'Probemos una venta de tu ferretería',
       body: 'Trae dos códigos similares y una situación de mostrador. Verifiquemos qué registra caja y qué cambia en el inventario.',
-      primary: hardwareCtas.demo,
+      primary: { ...hardwareCtas.demo, label: 'Coordinar demo de ferretería', analyticsLabel: 'Ferretería a demo POS' },
       secondary: hardwareCtas.whatsapp,
     },
   },
@@ -3755,7 +3781,7 @@ export const guidePages: LandingPageData[] = [
       },
       {
         title: '4. Separa las pruebas de unidad, caja y metro',
-        body: 'Si compras por caja y vendes por unidad, pide que te muestren una recepción realista y el saldo en la unidad de venta. Si vendes por metro, prueba una venta fraccionaria y revisa el redondeo. Si tienes bodegas o sucursales, comprueba existencias por ubicación. No des estos flujos por incluidos sin verlos en el plan y configuración que vas a usar.',
+        body: 'Si comprás por caja y vendés por unidad, probá con dos cajas ficticias de 12 tornillos. A ₡6.000 por caja antes de impuestos, registrarías 24 unidades a ₡500 cada una. Vendé 3 en la demo y comprobá que queden 21 en esa ubicación. Preguntá si la conversión se hace automáticamente o si hay que ingresar cantidad y costo por unidad. Si vendés por metro, probá aparte un corte de 2,75 m y revisá la cantidad cobrada, el redondeo y el saldo restante. Confirmá ambos flujos en el plan y la configuración que vas a usar.',
       },
     ],
     decisionTable: {

@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import type { LandingPageData } from '~/shared/data/seo-landings.data';
 import { buildLandingSchemas } from '~/utils/seo';
@@ -159,6 +160,29 @@ const CommercialLanding = ({ page }: CommercialLandingProps) => {
                       </li>
                     ))}
                   </ul>
+                )}
+                {section.figure && (
+                  <figure className="mt-6">
+                    <Image
+                      src={section.figure.src}
+                      alt={section.figure.alt}
+                      width={section.figure.width}
+                      height={section.figure.height}
+                      sizes="(min-width: 1024px) 45vw, 100vw"
+                      className="h-auto w-full rounded-lg border border-neutral-200 dark:border-slate-700"
+                    />
+                    <figcaption className="mt-3 text-sm leading-6 text-neutral-600 dark:text-slate-400">
+                      {section.figure.caption}{' '}
+                      <a
+                        href={section.figure.sourceHref}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-semibold text-blue-700 underline underline-offset-2 dark:text-blue-300"
+                      >
+                        Ver documentación de catálogo e inventario
+                      </a>
+                    </figcaption>
+                  </figure>
                 )}
               </section>
             ))}
