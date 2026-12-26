@@ -109,7 +109,7 @@ const faqs = [
   },
   {
     q: '¿Cómo descargo Asystec POS y preparo una demo?',
-    a: 'El botón Descargar Asystec POS de esta página abre el instalador para Windows. Antes de usarlo en producción, coordina con Asystec la configuración y una prueba con productos, formas de pago, usuarios y cierres de tu negocio.',
+    a: 'El botón Descargar instalador para Windows abre un archivo .exe cuando lo elegís. Si solo querés entender el flujo, probá la simulación web sin instalar. Confirmá con Asystec la licencia, la configuración de caja, los periféricos y una prueba antes de operar con datos reales.',
   },
 ];
 
@@ -173,9 +173,23 @@ const Page = () => {
                   data-analytics-type="secondary"
                   className="inline-flex items-center justify-center rounded-lg border border-blue-200 bg-white px-5 py-3 text-sm font-semibold text-blue-800 transition hover:bg-blue-50 dark:border-blue-700 dark:bg-transparent dark:text-blue-300 dark:hover:bg-blue-900/20"
                 >
-                  Descargar Asystec POS
+                  Descargar instalador para Windows
+                </a>
+                <a
+                  href="#demo-venta-sin-internet"
+                  data-analytics-event="cta_navigation"
+                  data-analytics-label="Probar demo web POS sin instalar"
+                  data-analytics-location="product_hero"
+                  data-analytics-type="secondary"
+                  className="inline-flex items-center justify-center rounded-lg border border-blue-200 bg-white px-5 py-3 text-sm font-semibold text-blue-800 transition hover:bg-blue-50 dark:border-blue-700 dark:bg-transparent dark:text-blue-300 dark:hover:bg-blue-900/20"
+                >
+                  Probar demo web sin instalar
                 </a>
               </div>
+              <p className="mt-3 text-sm text-gray-600 dark:text-slate-300">
+                La descarga abre un archivo .exe para Windows solo cuando elegís el botón. La simulación se usa en esta
+                página, sin descargar, activar una licencia ni hacer una venta real.
+              </p>
             </div>
 
             <div>
@@ -215,6 +229,37 @@ const Page = () => {
             ))}
           </div>
         </div>
+
+        <section aria-labelledby="pos-preparacion-title" className="mt-12 rounded-xl border border-gray-200 bg-white p-6 dark:border-slate-700 dark:bg-slate-800">
+          <h2 id="pos-preparacion-title" className="text-2xl font-bold text-gray-900 dark:text-white">
+            ¿Qué necesitás para instalar o probar Asystec POS?
+          </h2>
+          <div className="mt-5 grid gap-5 md:grid-cols-2">
+            <div>
+              <h3 className="font-semibold text-gray-900 dark:text-white">Antes de instalar en tu equipo</h3>
+              <ul className="mt-2 list-disc space-y-2 pl-5 text-sm text-gray-700 dark:text-slate-300">
+                <li>Una computadora con Windows y permiso para instalar la aplicación. Confirmá la compatibilidad de tu equipo y periféricos con soporte.</li>
+                <li>Licencia o código de activación de Asystec y una cuenta administradora inicial.</li>
+                <li>Conexión para activación y servicios externos; la operación de caja ya configurada puede trabajar localmente.</li>
+                <li>Impresora de tickets si la necesitás, caja configurada y datos fiscales si vas a emitir comprobantes electrónicos.</li>
+              </ul>
+            </div>
+            <div>
+              <h3 className="font-semibold text-gray-900 dark:text-white">Primeros pasos tras descargar el .exe</h3>
+              <ol className="mt-2 list-decimal space-y-2 pl-5 text-sm text-gray-700 dark:text-slate-300">
+                <li>Abrí el instalador que descargaste voluntariamente y luego iniciá Asystec POS.</li>
+                <li>Seguí el asistente inicial, activá la licencia y creá el administrador; no compartás esa cuenta para el uso diario de caja.</li>
+                <li>Revisá moneda, caja, impresora, catálogo y datos fiscales según tu negocio.</li>
+                <li>Con soporte, verificá una venta de prueba, el ticket y el cierre antes de operar con datos reales.</li>
+              </ol>
+            </div>
+          </div>
+          <p className="mt-5 text-sm text-gray-700 dark:text-slate-300">
+            No necesitás instalar nada para entender el flujo: la simulación guiada de abajo funciona en el navegador.
+            Consultá la <a href="https://asystec.gitbook.io/pos/primeros-pasos/quickstart" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 underline dark:text-blue-300">guía oficial de configuración inicial</a> o
+            solicitá una demo para confirmar requisitos y compatibilidad antes de descargar.
+          </p>
+        </section>
 
         <PosOfflineDemo />
 
