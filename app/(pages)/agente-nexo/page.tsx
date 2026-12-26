@@ -3,6 +3,7 @@ import JsonLd from '~/components/seo/JsonLd';
 import NexoHero from '~/components/widgets/NexoHero';
 import NexoUseCases from '~/components/nexo/NexoUseCases';
 import NexoDetails from '~/components/nexo/NexoDetails';
+import NexoApprovalDemo from '~/components/nexo/NexoApprovalDemo';
 import { NEXO_TITLE, NEXO_DESCRIPTION, nexoFaqs } from '~/shared/data/agente-nexo.data';
 import styles from '~/components/nexo/Nexo.module.css';
 import { absoluteUrl } from '~/utils/seo';
@@ -98,6 +99,7 @@ export default function Page() {
       <JsonLd data={[webpageSchema, serviceSchema, faqSchema, breadcrumbSchema]} />
       <NexoHero />
       <NexoUseCases />
+      <NexoApprovalDemo />
       <NexoDetails />
     </div>
   );
