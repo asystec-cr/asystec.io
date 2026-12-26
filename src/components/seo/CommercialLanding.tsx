@@ -151,6 +151,18 @@ const CommercialLanding = ({ page }: CommercialLandingProps) => {
               <section key={section.title} className="rounded-md border border-neutral-200 p-6 dark:border-slate-800">
                 <h2 className="text-2xl font-bold">{section.title}</h2>
                 <p className="mt-3 text-base leading-8 text-neutral-700 dark:text-slate-300">{section.body}</p>
+                {section.links?.length ? (
+                  <div className="mt-5 flex flex-col items-start gap-2 sm:flex-row sm:flex-wrap">
+                    {section.links.map((link) => (
+                      <LandingLink
+                        key={link.href}
+                        {...link}
+                        variant={link.href.startsWith('/contact') ? 'primary' : 'secondary'}
+                        location="scenario_links"
+                      />
+                    ))}
+                  </div>
+                ) : null}
                 {section.items && (
                   <ul className="mt-5 space-y-2 text-sm leading-6 text-neutral-700 dark:text-slate-300">
                     {section.items.map((item) => (
@@ -218,7 +230,7 @@ const CommercialLanding = ({ page }: CommercialLandingProps) => {
             <h2 className="text-2xl font-bold md:text-3xl">Preguntas frecuentes</h2>
             <div className="mt-6 divide-y divide-neutral-200 rounded-md border border-neutral-200 bg-white dark:divide-slate-800 dark:border-slate-800 dark:bg-slate-950">
               {page.faqs.map((faq) => (
-                <section key={faq.question} className="p-5">
+                <section key={faq.question} id={faq.anchor} className="scroll-mt-28 p-5">
                   <h3 className="text-lg font-bold">{faq.question}</h3>
                   <p className="mt-2 text-sm leading-7 text-neutral-700 dark:text-slate-300">{faq.answer}</p>
                 </section>

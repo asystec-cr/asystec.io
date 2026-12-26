@@ -5,6 +5,7 @@ import { restauranteProProductPage } from './products/restaurante-pro.data';
 export type FaqItem = {
   question: string;
   answer: string;
+  anchor?: string;
 };
 
 export type LandingLink = {
@@ -16,6 +17,7 @@ export type LandingLink = {
 export type LandingSection = {
   title: string;
   body: string;
+  links?: LandingLink[];
   items?: string[];
 };
 
@@ -2191,6 +2193,16 @@ export const industryPages: LandingPageData[] = [
           'Reportes necesarios para compras, ventas y cierre diario',
         ],
       },
+      {
+        title: 'Elegí una prueba antes de pedir la demo',
+        body: 'Empezá por el escenario que más te preocupa. Reutilizá los ejemplos de caja y peso con datos de muestra; la compatibilidad de la balanza, etiqueta o dispositivo se confirma en una demo, no por una lista de funciones.',
+        links: [
+          { label: 'Practicar cierre por efectivo, tarjeta y SINPE', href: '/blog/como-cuadrar-caja-minisuper' },
+          { label: 'Ver ejercicio de etiqueta y peso', href: '#prueba-venta-por-peso' },
+          { label: 'Simular una venta sin internet', href: '/asystec-pos#demo-venta-sin-internet' },
+          { ...miniSuperCtas.demo, label: 'Coordinar demo para minisúper', analyticsLabel: 'Minisúper escenario a demo POS' },
+        ],
+      },
     ],
     decisionTable: {
       title: 'Criterios para elegir POS para un minisuper',
@@ -2240,6 +2252,7 @@ export const industryPages: LandingPageData[] = [
           'Si. Una implementacion puede iniciar con ventas, productos, inventario y facturacion, y luego ampliar usuarios, reportes, permisos o sucursales segun el crecimiento.',
       },
       {
+        anchor: 'prueba-venta-por-peso',
         question: '¿Cómo puedo probar la venta de productos por peso?',
         answer:
           'Lleva una etiqueta de muestra y el modelo de la balanza. Con datos ficticios, verifica que 0,625 kg a ₡2.400 por kg den ₡1.500 antes de ajustes y que el inventario por peso baje 0,625 kg. Confirma la lectura de esa etiqueta y la compatibilidad del equipo durante la demo.',
