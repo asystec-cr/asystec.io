@@ -20,7 +20,7 @@ export const restaurantesIndustryPage: LandingPageData = {
   answer:
     'Un restaurante en Costa Rica necesita un POS que conecte caja, facturacion electronica, productos, usuarios, cierres e inventario. Antes de elegir, conviene hacer una demo con el flujo real del local, incluyendo turnos, menu, reportes y cualquier operacion con mesas o cocina.',
   intro:
-    'Asystec ayuda a restaurantes a evaluar un POS para vender rapido, facturar, controlar caja, ordenar productos, revisar cierres y preparar reportes sin depender de hojas separadas.',
+    'Asystec ayuda a restaurantes a evaluar caja, facturación, inventario y reportes. Si atendés mesas y enviás comandas a cocina, revisá por separado el recorrido de Restaurante Pro antes de contratar.',
   primaryCta: contactCta,
   secondaryCta: whatsappCta,
   highlights: [
@@ -128,6 +128,7 @@ export const restaurantesIndustryPage: LandingPageData = {
     },
   ],
   related: [
+    { label: 'Simular mesa, cocina y división de cuenta con Restaurante Pro', href: '/restaurante-pro#demo-mesa-cocina-caja' },
     { label: 'Restaurante Pro: mesas, cocina y caja', href: '/restaurante-pro' },
     { label: 'Asystec POS', href: '/asystec-pos' },
     { label: 'Sistema POS', href: '/soluciones/pos' },
@@ -138,4 +139,10 @@ export const restaurantesIndustryPage: LandingPageData = {
     { label: 'Software para negocios', href: '/software-para-negocios-costa-rica' },
     { label: 'Coordinar demo', href: '/contact' },
   ],
+  finalCta: {
+    title: '¿Tu restaurante atiende mesas y cocina?',
+    body: 'El POS general y Restaurante Pro son opciones distintas. Probá el recorrido ficticio de una mesa, la comanda de cocina y la cuenta dividida; confirmá después versión, estaciones, red local, equipos y roles.',
+    primary: { label: 'Probar recorrido de Restaurante Pro', href: '/restaurante-pro#demo-mesa-cocina-caja' },
+    secondary: { label: 'Coordinar demo de Restaurante Pro', href: '/contact?producto=restaurante-pro#coordinar-demo' },
+  },
 };
