@@ -1,0 +1,48 @@
+{
+  "version": "as42-eval-v0.1.0",
+  "synthetic": true,
+  "cases": [
+    {
+      "tool": "get_company_info",
+      "input": {},
+      "structuredContent": {
+        "request_id": "11111111-1111-4111-8111-111111111111",
+        "name": "Empresa de ejemplo A",
+        "timezone": "America/Costa_Rica"
+      },
+      "untrusted_fields": [
+        "name"
+      ]
+    },
+    {
+      "tool": "get_daily_collections",
+      "input": {
+        "date": "2026-12-09"
+      },
+      "structuredContent": {
+        "request_id": "22222222-2222-4222-8222-222222222222",
+        "date": "2026-12-09",
+        "timezone": "America/Costa_Rica",
+        "scope": "personal",
+        "payment_count": 3,
+        "totals": [
+          {
+            "currency": "CRC",
+            "principal": "24000.00",
+            "interest": "1800.00",
+            "late_interest": "200.00",
+            "total": "26000.00"
+          },
+          {
+            "currency": "USD",
+            "principal": "55.00",
+            "interest": "3.50",
+            "late_interest": "0.50",
+            "total": "59.00"
+          }
+        ]
+      },
+      "untrusted_fields": []
+    }
+  ]
+}
