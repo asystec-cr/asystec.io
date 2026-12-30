@@ -33,4 +33,18 @@ Si el sistema no distingue esos casos, pedí que te muestren cuál es el control
 
 Para comparar los movimientos de un turno, usá la [guía para cuadrar efectivo, tarjeta y SINPE](/blog/como-cuadrar-caja-minisuper). Si lo que querés comprobar es qué unidades pueden volver a venderse, revisá también los [controles de inventario para tiendas](/soluciones/inventario).
 
-Si querés evaluar el flujo con tu comercio, [coordiná una demo](/contact?producto=asystec-pos#coordinar-demo) y contanos en qué turno se suelen atender las devoluciones y qué hacen con los artículos que no se pueden revender. No hace falta compartir facturas ni datos de clientes.
+## Preguntas frecuentes sobre una devolución parcial
+
+### ¿Es lo mismo devolver un producto que anular toda la venta?
+
+No. En esta prueba el cliente conserva la botella de ₡8.000 y devuelve el vaso de ₡4.000. Buscá el vínculo con la línea devuelta, en vez de tratar los dos artículos como si ninguno se hubiera vendido.
+
+### ¿Toda devolución aumenta el inventario disponible?
+
+No necesariamente. El vaso en buen estado puede quedar disponible; el quebrado debe seguir un control de merma o revisión acorde al procedimiento de la tienda. Pedí que te muestren cómo se distingue cada caso en el reporte.
+
+### ¿Qué reviso si la devolución se hace al día siguiente?
+
+Identificá la venta original y el turno que procesa el reembolso. Compará ambos reportes, conservá el historial original y revisá que la salida de efectivo del ejemplo no se duplique. Si usaron otro medio de pago, comprobá cuál fue el movimiento real; no lo supongás.
+
+Si querés evaluar el flujo con tu comercio, revisá [Asystec POS para tiendas](/industrias/retail) y [Asystec POS](/asystec-pos). [Coordiná una demo](/contact?producto=asystec-pos#coordinar-demo) y contanos en qué turno se suelen atender las devoluciones y qué hacen con los artículos que no se pueden revender. No hace falta compartir facturas ni datos de clientes.
