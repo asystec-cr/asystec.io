@@ -35,7 +35,7 @@ export const facturaProProductPage: LandingPageData = {
   modules: ['Comprobantes', 'Clientes', 'Productos o servicios', 'Cotizaciones', 'Pagos', 'Reportes'],
   modulesTitle: 'Procesos que conviene revisar en Factura Pro',
   modulesIntro:
-    'Lleva ejemplos reales a la demo para revisar el recorrido desde la cotización hasta el comprobante, el pago y el reporte. Confirma documentos, usuarios, volumen de trabajo y conexiones necesarias.',
+    'En la demo revisamos una cotización, un comprobante y un pago de prueba. Usá datos ficticios para ver cómo encaja el flujo en tu negocio.',
   sections: [
     {
       title: 'Del cliente y la cotizacion al comprobante',
@@ -58,13 +58,14 @@ export const facturaProProductPage: LandingPageData = {
       ],
     },
     {
-      title: 'Que llevar a una demo de Factura Pro',
-      body: 'Una muestra pequena permite revisar el flujo con menos supuestos. Conviene llevar ejemplos de clientes, productos o servicios, cotizaciones, comprobantes, formas de pago, usuarios y reportes que hoy usa el negocio.',
+      title: 'Qué llevar a una demo de Factura Pro',
+      body: 'Con un ejemplo ficticio alcanza. Contanos qué tipos de comprobantes emitís, cómo registrás pagos y qué reportes necesitás. No hace falta compartir cédulas, facturas ni XML reales.',
       items: [
         'Tipos de comprobante que utiliza la operacion',
-        'Ejemplos de productos, servicios y clientes',
+        'Ejemplos ficticios de clientes, productos o servicios',
         'Forma actual de cotizar y registrar pagos',
         'Consultas y reportes necesarios para administrar',
+        'Probá un caso ficticio: dos servicios a ₡12.500 cada uno. Compará el subtotal de ₡25.000 entre la cotización y el comprobante de muestra; luego revisá cómo quedaría un pago simulado, sin emitir ni cobrar de verdad.',
       ],
     },
     {
@@ -133,7 +134,7 @@ export const facturaProProductPage: LandingPageData = {
     {
       question: 'Se pueden migrar clientes y productos desde otro sistema?',
       answer:
-        'La migracion no debe asumirse. Asystec necesita revisar una muestra, calidad de datos, campos disponibles, volumen y alcance historico antes de confirmar una importacion.',
+        'La migración no debe asumirse. Para la primera demo, recreá los campos de tu archivo con datos ficticios. Antes de confirmar una importación, hay que revisar el formato, la calidad de los datos, el volumen y el historial que querés trasladar.',
     },
     {
       question: 'Factura Pro incluye inventario, contabilidad o integraciones?',
@@ -163,8 +164,8 @@ export const facturaProProductPage: LandingPageData = {
   relatedIntro:
     'Estas paginas ayudan a separar facturacion, venta presencial, cobranza, migracion y necesidades propias de una empresa de servicios.',
   finalCta: {
-    title: 'Prueba Factura Pro con una muestra real',
-    body: 'Comparte ejemplos de clientes, productos o servicios, cotizaciones, comprobantes, pagos y reportes para confirmar el alcance antes de cambiar de sistema. Si continuás en WhatsApp, revisá y enviá el mensaje ahí.',
+    title: 'Probá Factura Pro con un ejemplo ficticio',
+    body: 'Revisemos una cotización, un comprobante y un pago de prueba. Si continuás por WhatsApp, contanos qué querés probar sin adjuntar cédulas, facturas ni XML reales.',
     primary: contactCta,
     secondary: whatsappCta,
   },
