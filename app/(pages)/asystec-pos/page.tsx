@@ -31,7 +31,7 @@ const benefits = [
 const features = [
   'Facturacion electronica para Costa Rica (TRIBU / Hacienda).',
   'Sistema POS de escritorio de alto rendimiento.',
-  'Aplicacion movil para indicadores y control operativo.',
+  'Monitoreo móvil sujeto a versión y disponibilidad confirmadas.',
   'Actualizaciones automaticas del sistema.',
   'Seguridad por perfiles de usuario y trazabilidad de operaciones.',
 ];
@@ -145,7 +145,7 @@ const Page = () => {
                   Alto rendimiento para caja e inventario
                 </p>
                 <p className="rounded-lg border border-blue-100 bg-white/80 px-3 py-2 dark:border-slate-700 dark:bg-slate-800/80">
-                  Aplicacion movil para monitoreo
+                  Monitoreo móvil sujeto a versión y disponibilidad confirmadas
                 </p>
                 <p className="rounded-lg border border-blue-100 bg-white/80 px-3 py-2 dark:border-slate-700 dark:bg-slate-800/80">
                   Seguridad y respaldos empresariales
@@ -257,7 +257,7 @@ const Page = () => {
           <p className="mt-5 text-sm text-gray-700 dark:text-slate-300">
             No necesitás instalar nada para entender el flujo: la simulación guiada de abajo funciona en el navegador.
             Consultá la <a href="https://asystec.gitbook.io/pos/primeros-pasos/quickstart" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 underline dark:text-blue-300">guía oficial de configuración inicial</a> o
-            solicitá una demo para confirmar requisitos y compatibilidad antes de descargar.
+            solicitá una demo para confirmar requisitos y compatibilidad antes de descargar. Consultá también la <a href="/recursos/uso-por-dispositivo.html#pos" className="font-semibold text-blue-700 underline dark:text-blue-300">guía de acceso por dispositivo</a>.
           </p>
         </section>
 
@@ -323,11 +323,11 @@ const Page = () => {
                 </p>
                 <h3 className="mt-2 text-lg font-semibold text-gray-900 dark:text-white">Operacion en crecimiento</h3>
                 <p className="mt-1 text-sm font-medium text-gray-600 dark:text-slate-300">
-                  Para equipos que necesitan mas control, aplicacion movil, modulos avanzados y soporte prioritario.
+                  Para equipos que necesitan más control, módulos avanzados y soporte prioritario; el monitoreo móvil se confirma según versión y disponibilidad.
                 </p>
                 <ul className="mt-3 space-y-1 text-sm text-gray-600 dark:text-slate-300">
                   <li>Multiples puntos de venta</li>
-                  <li>App movil</li>
+                  <li>Monitoreo móvil: confirmar versión y disponibilidad</li>
                   <li>Modulos avanzados y autoupdate</li>
                   <li>Soporte prioritario</li>
                 </ul>
