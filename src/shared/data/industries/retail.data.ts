@@ -59,6 +59,14 @@ export const retailIndustryPage: LandingPageData = {
       ],
     },
     {
+      title: 'Probá el mostrador con productos de tu negocio',
+      body: 'Si vendés repuestos o productos de panadería, empezá por verificar el catálogo, el cobro y el inventario de artículos terminados. Estos ejemplos son ficticios: pedí una demo adaptada a tus necesidades, sin emitir comprobantes ni cobrar dinero real.',
+      items: [
+        'Repuestos: prepará dos referencias parecidas con 3 y 1 unidades. Una vez confirmada la aplicación de la pieza por tus medios habituales, probá vender una unidad de la primera referencia. Revisá si quedan 2 de esa referencia y 1 de la otra. Si necesitás búsqueda por VIN, equivalencias o compatibilidad automática, pedí confirmación aparte.',
+        'Panadería de mostrador: partí de 20 unidades terminadas, simulá la venta de 14 y separá 2 que no se pueden vender. Validá cómo registrar la baja con motivo y responsable, si la configuración lo permite, y cómo comprobar las 4 unidades restantes. Si necesitás recetas, costeo por lote, producción o merma de insumos, evaluá el flujo especializado antes de contratar.',
+      ],
+    },
+    {
       title: 'Reportes para duenos y gerencia',
       body: 'Registrar ventas no basta si administracion sigue consolidando archivos. La evaluacion debe partir de las decisiones que necesita tomar el negocio y del nivel de detalle esperado por tienda, caja, usuario o periodo.',
       items: [
@@ -130,6 +138,11 @@ export const retailIndustryPage: LandingPageData = {
       question: 'Puedo controlar varias tiendas o bodegas?',
       answer:
         'Asystec puede evaluar ventas, inventario, usuarios, permisos y reportes por ubicacion. El alcance debe definir sucursales, bodegas, movimientos entre puntos y la informacion consolidada que necesita gerencia.',
+    },
+    {
+      question: '¿Puedo evaluar una repuestera o una panadería de mostrador?',
+      answer:
+        'Sí, podés solicitar una demo de catálogo, caja e inventario con referencias o productos terminados ficticios. El alcance se confirma con la prueba. No des por hecho que incluye compatibilidad vehicular, recetas, producción, trazabilidad por lote o control de vencimientos; indicá si alguno de esos requisitos es indispensable.',
     },
     {
       question: 'Que informacion conviene llevar a la demo?',
