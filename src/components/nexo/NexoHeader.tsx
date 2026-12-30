@@ -10,6 +10,7 @@ const links = [
   { href: '/agente-nexo#que-hace', label: 'Qué puede hacer' },
   { href: '/agente-nexo#como-funciona', label: 'Cómo funciona' },
   { href: '/agente-nexo#planes', label: 'A su medida' },
+  { href: '/blog#recursos-nexo', label: 'Recursos y ayuda' },
 ];
 
 export default function NexoHeader() {
