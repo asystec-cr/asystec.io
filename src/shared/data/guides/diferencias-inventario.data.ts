@@ -24,7 +24,7 @@ export const inventoryDifferencesGuidePage: LandingPageData = {
   primaryCta: contactCta,
   secondaryCta: whatsappCta,
   heroNote:
-    'El origen puede variar por producto, bodega, usuario y periodo. Una demo util debe partir de ejemplos reales y no de una lista generica de funciones.',
+    'El origen puede variar por producto, bodega, usuario y periodo. Para la demo, prepará un caso ficticio que reproduzca tu operación, sin compartir registros reales.',
   highlightsTitle: 'Senales de que el problema necesita una revision estructurada',
   highlights: [
     'El conteo fisico cambia cada vez que se repite o depende de archivos separados.',
@@ -64,6 +64,17 @@ export const inventoryDifferencesGuidePage: LandingPageData = {
         'Usa una lista o captura que identifique cada producto sin ambiguedad.',
         'Anota ventas, recepciones o traslados ocurridos durante el conteo.',
         'Pide una segunda revision para las diferencias mas importantes.',
+      ],
+    },
+    {
+      title: 'Ejemplo: contar inventario sin cerrar la tienda',
+      body: 'Si la tienda sigue abierta, compará el inventario físico y el saldo del sistema a la misma hora. Contá un solo producto y una ubicación a la vez, y anotá las ventas y entradas de ese producto que ocurran mientras contás.',
+      items: [
+        'A las 10:00, el sistema muestra 32 unidades de un producto en la tienda. Antes de cerrar el conteo se venden 5 y se reciben 4 en esa misma ubicación.',
+        'A las 10:15, la cantidad esperada es 31 (32 − 5 + 4). Si el conteo físico, actualizado a esa hora, da 30, revisá una diferencia de 1 unidad, no de 2.',
+        'Si el sistema ya muestra 31 a las 10:15, no vuelvas a restar las ventas ni a sumar la recepción. Si falta registrar un movimiento, verificalo antes de autorizar un ajuste.',
+        'Antes de guardar un ajuste, revisá si hubo más movimientos. Si a las 10:16 se vendió y registró otra unidad, compará 29 unidades físicas (30 − 1) con 30 esperadas (31 − 1). El faltante sigue siendo de una unidad: no guardés el conteo anterior como saldo actual.',
+        'En la demo, pedí probar la venta y la recepción con un producto ficticio. Confirmá si podés identificar hora, ubicación y responsable sin afectar la caja real.',
       ],
     },
     {
@@ -138,12 +149,12 @@ export const inventoryDifferencesGuidePage: LandingPageData = {
     {
       question: 'Un POS puede ayudar a reducir diferencias de inventario?',
       answer:
-        'Puede ayudar si ventas, compras, devoluciones, traslados y ajustes actualizan existencias con usuarios e historial claros. La demo debe probar esos movimientos con productos reales y confirmar que reportes y permisos necesita el negocio.',
+        'Puede ayudar si ventas, compras, devoluciones, traslados y ajustes actualizan existencias con usuarios e historial claros. Probá esos movimientos con productos ficticios y confirmá qué reportes y permisos necesita el negocio.',
     },
     {
       question: 'Que informacion conviene llevar a una demo de inventario?',
       answer:
-        'Lleva una muestra de productos, codigos, unidades, existencias actuales, ubicaciones, ejemplos de diferencias, archivos usados y los movimientos que hoy son dificiles de rastrear. Eso permite evaluar el flujo sin prometer una importacion o configuracion antes de revisar los datos.',
+        'Prepará un producto ficticio, dos ubicaciones y uno o dos movimientos difíciles de rastrear. Podés reproducir el formato de tus archivos con datos inventados, sin enviar reportes de existencias ni datos de clientes o proveedores.',
     },
   ],
   relatedTitle: 'Recursos para ordenar el control de inventario',
@@ -159,8 +170,8 @@ export const inventoryDifferencesGuidePage: LandingPageData = {
     { label: 'Coordinar demo', href: '/contact' },
   ],
   finalCta: {
-    title: 'Lleva una diferencia real de inventario a la demo',
-    body: 'Asystec puede revisar productos, ubicaciones, movimientos, usuarios y reportes para demostrar como quedaria el control de inventario en el flujo real de tu negocio.',
+    title: 'Probá una diferencia de inventario con datos ficticios',
+    body: 'Usá un producto de ejemplo y simulá un conteo con una venta entre el inicio y el cierre. Revisá en la demo si el historial permite explicar la diferencia sin cambiar existencias reales.',
     primary: contactCta,
     secondary: whatsappCta,
   },
