@@ -19,6 +19,15 @@ const pageWithDemo = {
   finalCta: page.finalCta && { ...page.finalCta, primary: { ...page.finalCta.primary, href: demoHref } },
 };
 
-const Page = () => <CommercialLanding page={pageWithDemo} afterHero={<CobrosAbonoDemo />} />;
+const Page = () => (
+  <>
+    <CommercialLanding page={pageWithDemo} afterHero={<CobrosAbonoDemo />} />
+    <section className="mx-auto max-w-7xl px-4 py-8 md:px-6" aria-labelledby="cobros-dispositivos">
+      <h2 id="cobros-dispositivos" className="text-xl font-bold">Acceso web y aplicación móvil</h2>
+      <p className="mt-2">Confirmá disponibilidad para tu dispositivo y las funciones de la versión correspondiente.</p>
+      <a className="mt-3 inline-flex min-h-[44px] items-center font-semibold text-blue-700 underline dark:text-blue-300" href="/recursos/uso-por-dispositivo.html#cobros">Consultar guía de acceso por dispositivo</a>
+    </section>
+  </>
+);
 
 export default Page;

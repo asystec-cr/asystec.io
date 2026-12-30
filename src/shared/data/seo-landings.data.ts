@@ -1149,7 +1149,7 @@ export const solutionPages: LandingPageData[] = [
         },
         {
           factor: 'Crecimiento',
-          question: 'Si necesitas más puntos de venta, usuarios, bodegas o una aplicación móvil.',
+          question: 'Si necesitás más puntos de venta, usuarios, bodegas o evaluar monitoreo móvil según versión y disponibilidad.',
           impact: 'Ayuda a comparar el alcance inicial con las necesidades previstas del negocio.',
         },
       ],
@@ -1158,7 +1158,7 @@ export const solutionPages: LandingPageData[] = [
       {
         question: '¿Cómo se cotiza Asystec POS?',
         answer:
-          'La cotización depende de los puntos de venta, la aplicación móvil, los módulos, la implementación y el nivel de soporte. En la demo se revisa el alcance real antes de contratar.',
+          'La cotización depende de los puntos de venta, los módulos, la implementación y el nivel de soporte. Si necesitás monitoreo móvil, confirmá la versión y disponibilidad en la demo antes de contratar.',
       },
       {
         question: '¿Asystec POS funciona si se cae internet?',

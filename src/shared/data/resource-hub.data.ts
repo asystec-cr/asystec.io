@@ -86,6 +86,7 @@ export const productResources: ProductResource[] = [
 ];
 
 export const sharedResources = [
+  { label: 'Acceso desde celular o computadora', href: '/recursos/uso-por-dispositivo.html' },
   { label: 'Preguntas frecuentes de Asystec', href: '/faqs' },
   { label: 'Soporte para clientes', href: '/contact#soporte' },
   { label: 'Estado de sistemas Asystec', href: 'https://status.asysteccr.com/' },
