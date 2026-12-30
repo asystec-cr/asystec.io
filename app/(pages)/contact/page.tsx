@@ -2,6 +2,7 @@ import Link from 'next/link';
 
 import JsonLd from '~/components/seo/JsonLd';
 import Contact from '~/components/widgets/Contact';
+import SupportDirectory, { ContactIntents } from '~/components/widgets/SupportDirectory';
 import DemoContactForm from '~/components/widgets/DemoContactForm';
 import { contactLeadContact } from '~/shared/data/pages/contact.data';
 import { demoWhatsAppHref, getDemoProduct } from '~/shared/marketing/demo-contact.mjs';
@@ -85,7 +86,7 @@ const faqs = [
   {
     question: 'Dónde solicito soporte si ya uso un producto de Asystec?',
     answer:
-      'Si ya eres cliente, escribe por WhatsApp e indica el producto, la situación y el resultado esperado. También puedes consultar las preguntas frecuentes y la documentación pública antes de enviar el caso.',
+      'Si ya sos cliente, entrá a soporte para clientes: allí encontrás el canal técnico, documentación, recuperación de acceso y el enlace al estado del servicio. No necesitás solicitar una demo.',
   },
 ];
 
@@ -153,6 +154,7 @@ const ContactPageContent = ({
   <>
     <JsonLd data={schemas} />
     <main className="bg-white text-gray-950 dark:bg-slate-950 dark:text-white">
+      <ContactIntents />
       <section className="border-b border-gray-200 bg-gradient-to-br from-blue-50 via-white to-cyan-50 py-14 dark:border-slate-800 dark:from-slate-900 dark:via-slate-950 dark:to-slate-900 md:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <p className="text-sm font-semibold uppercase tracking-[0.18em] text-blue-700 dark:text-blue-300">
@@ -268,22 +270,7 @@ const ContactPageContent = ({
         </div>
       </section>
 
-      <section id="soporte" aria-labelledby="soporte-title" className="scroll-mt-32 py-10">
-        <div className="mx-auto max-w-4xl px-4 sm:px-6">
-          <h2 id="soporte-title" className="text-2xl font-bold">Soporte para clientes</h2>
-          <p className="mt-3 leading-7 text-gray-700 dark:text-slate-300">
-            Si ya usás Asystec, completá el mensaje con el producto y lo que pasó. Envialo desde WhatsApp y no compartás contraseñas.
-          </p>
-          <a
-            href={`https://wa.me/50689754741?text=${encodeURIComponent('Hola Asystec, necesito soporte. Producto: ')}`}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn mt-4"
-          >
-            Abrir WhatsApp para soporte
-          </a>
-        </div>
-      </section>
+      <SupportDirectory />
 
       <section className="border-y border-gray-200 bg-gray-50 py-14 dark:border-slate-800 dark:bg-slate-900 md:py-20">
         <div className="mx-auto max-w-4xl px-4 sm:px-6">
