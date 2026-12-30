@@ -200,6 +200,18 @@ const CommercialLanding = ({ page }: CommercialLandingProps) => {
                         </th>
                         <td className="px-5 py-4 align-top leading-7 text-neutral-700 dark:text-slate-300">
                           {row.question}
+                          {row.route && (
+                            <Link
+                              href={row.route.href}
+                              className="mt-2 block font-semibold text-blue-700 underline underline-offset-2 dark:text-blue-300"
+                              data-analytics-event="cta_navigation"
+                              data-analytics-label={row.route.label}
+                              data-analytics-location="decision_table"
+                              data-analytics-type="secondary"
+                            >
+                              {row.route.label} →
+                            </Link>
+                          )}
                         </td>
                         <td className="px-5 py-4 align-top leading-7 text-neutral-700 dark:text-slate-300">
                           {row.impact}

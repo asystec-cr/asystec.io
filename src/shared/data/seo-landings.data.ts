@@ -23,6 +23,7 @@ export type LandingDecisionRow = {
   factor: string;
   question: string;
   impact: string;
+  route?: LandingLink;
 };
 
 export type LandingDecisionTable = {
@@ -181,7 +182,7 @@ export const pillarPage: LandingPageData = {
   ],
   decisionTable: {
     title: 'Que tipo de software evaluar segun la necesidad',
-    body: 'Esta tabla sirve como punto de partida para llegar a una demo con un problema concreto. El alcance final depende de usuarios, volumen, datos, sucursales, equipos e integraciones.',
+    body: 'Elegí por la tarea que más necesitás resolver. Asystec POS, Factura Pro y Cobros Pro son productos, no tres planes de un mismo paquete. Los límites, módulos incluidos y condiciones comerciales deben confirmarse en la cotización.',
     headers: {
       factor: 'Necesidad principal',
       question: 'Ruta que conviene evaluar',
@@ -190,18 +191,21 @@ export const pillarPage: LandingPageData = {
     rows: [
       {
         factor: 'Vender en caja y controlar productos',
-        question: 'Asystec POS con ventas, inventario, facturacion y reportes.',
+        question: 'Asystec POS: ideal para comercios con mostrador, caja e inventario.',
+        route: { label: 'Ver Asystec POS', href: '/asystec-pos' },
         impact: 'Cantidad de cajas, usuarios, productos, medios de pago y forma actual de cerrar.',
       },
       {
         factor: 'Emitir comprobantes sin una caja completa',
-        question: 'Factura Pro o la solucion de facturacion electronica.',
+        question: 'Factura Pro: ideal para servicios y negocios que necesitan cotizar y emitir comprobantes electrónicos sin una caja completa.',
+        route: { label: 'Ver Factura Pro', href: '/facturacionapp' },
         impact: 'Tipos de comprobante, clientes, cotizaciones, pagos y volumen de documentos.',
       },
       {
         factor: 'Dar seguimiento a saldos y pagos',
-        question: 'Cobros Pro y la solucion de cuentas por cobrar.',
-        impact: 'Cartera actual, responsables, recordatorios, acuerdos de pago y reportes necesarios.',
+        question: 'Cobros Pro: ideal cuando la prioridad es registrar abonos, consultar saldos y dar seguimiento a una cartera de clientes.',
+        route: { label: 'Ver Cobros Pro', href: '/cobrosapp' },
+        impact: 'Cantidad aproximada de clientes con saldo, usuarios y necesidades de estados de cuenta y recordatorios. Usá ejemplos ficticios.',
       },
       {
         factor: 'Ordenar ventas, contactos y seguimiento',
@@ -235,6 +239,11 @@ export const pillarPage: LandingPageData = {
       question: 'Cuando conviene software a la medida en lugar de un producto listo?',
       answer:
         'Conviene evaluarlo cuando el negocio tiene flujos propios, varios roles, aprobaciones, portales o integraciones que una herramienta lista deja fuera. Si el proceso es estandar, un producto existente suele reducir tiempo y complejidad.',
+    },
+    {
+      question: '¿Qué debo confirmar antes de contratar?',
+      answer:
+        'Pedí por escrito el producto y módulos incluidos, cantidad de usuarios, emisores, cajas o sucursales según corresponda, límites y período de cobro, impuestos, condiciones de renovación, instalación, migración, soporte y extras. Los términos dependen de la propuesta: no asumás que todos los productos forman parte de un mismo paquete.',
     },
     {
       question: 'Que informacion debo llevar a una demo con Asystec?',
